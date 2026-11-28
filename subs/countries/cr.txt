@@ -2,7 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vmess://eyJhZGQiOiAiMTkwLjkzLjI0NC4yMDEiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiY2hyb21lIiwgImhvc3QiOiAiYXJnby10dW5uZWwuMTExODc0Lnh5eiIsICJpZCI6ICI1ZjFkNmQzMi03NmIzLTQ1NjItODk4Mi1kZjJiN2MxMjI3MDgiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLzVmMWQ2ZDMyLTc2YjMtNDU2Mi04OTgyLWRmMmI3YzEyMjcwOC12bSIsICJwb3J0IjogIjQ0MyIsICJwcyI6ICJb8J+HqPCfh7cgQ1JdIFZNZXNzLXdzIHwgc3JjOjB4cmFkaWthbC1hbGwiLCAic2N5IjogImF1dG8iLCAic25pIjogImFyZ28tdHVubmVsLjExMTg3NC54eXoiLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
+vmess://eyJ2IjogIjIiLCAicHMiOiAiW/Cfh6jwn4e3IENSXSBWTWVzcy13cyB8IHNyYzoweHJhZGlrYWwtYWxsIiwgImFkZCI6ICIxOTAuOTMuMjQ0LjIwMSIsICJwb3J0IjogIjQ0MyIsICJpZCI6ICI1ZjFkNmQzMi03NmIzLTQ1NjItODk4Mi1kZjJiN2MxMjI3MDgiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogImFyZ28tdHVubmVsLjExMTg3NC54eXoiLCAicGF0aCI6ICIvNWYxZDZkMzItNzZiMy00NTYyLTg5ODItZGYyYjdjMTIyNzA4LXZtIiwgInRscyI6ICJ0bHMiLCAic25pIjogImFyZ28tdHVubmVsLjExMTg3NC54eXoiLCAidGVzdF9uYW1lIjogIjEwOSJ9
 trojan://bpb-trojan@190.93.244.202:443?path=/tr?ed&security=tls&host=fcspring.ggff.net&type=ws&sni=fcspring.ggff.net#[🇨🇷 CR] Trojan-ws | src:0xradikal-all
 vless://9443badf-414f-4b12-b19a-7cc2c7431163@190.93.244.47:8443?path=/man&security=tls&encryption=none&insecure=0&host=moz.ar-marz.fun&fp=chrome&type=ws&allowInsecure=0&sni=moz.ar-marz.fun#[🇨🇷 CR] VLESS-ws | src:0xradikal-all
 vless://9443badf-414f-4b12-b19a-7cc2c7431163@190.93.247.95:8443?path=/man&security=tls&encryption=none&insecure=0&host=moz.ar-marz.fun&fp=chrome&type=ws&allowInsecure=0&sni=moz.ar-marz.fun#[🇨🇷 CR] VLESS-ws | src:0xradikal-all
