@@ -1896,6 +1896,45 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "tg-configx2ray",
+      "name": "Telegram @configx2ray",
+      "url": "https://t.me/s/configx2ray",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-shadowsockskeys",
+      "name": "Telegram @shadowsockskeys",
+      "url": "https://t.me/s/shadowsockskeys",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-vcpbak",
+      "name": "Telegram @vcpbak",
+      "url": "https://t.me/s/vcpbak",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
