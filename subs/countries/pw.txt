@@ -9,3 +9,4 @@ vless://7d3b945d-0f23-4719-9fae-50033251e2fd@mci.tahermollaei.pw:443?sni=5tut117
 vless://907d141f-28dd-41af-914d-8daed7905a06@rz.leoshop.pw:2086/?type=tcp&encryption=none&flow=#[🇵🇼 PW] VLESS-tcp | src:lalatinahub-mineral
 vless://c9032a96-614a-4e8c-bc01-c96aa2ef749c@zarin8i.alireza031.pw:26734/?type=ws&encryption=none&flow=&path=%2F#[🇵🇼 PW] VLESS-ws | src:lalatinahub-mineral
 vless://d7c8dc05-cde7-404a-9245-021b97fabe27@zarin3i1.alireza031.pw:49342/?type=ws&encryption=none&flow=&host=yBYTT.divarcdn.com%2CkDhBx.snappfood.ir%2CvOAjf.yjc.ir%2CLpi2l.digikala.com%2CN5NBR.tic.ir&path=%2FZarin3#[🇵🇼 PW] VLESS-ws | src:lalatinahub-mineral
+vless://c5eaf70e-90e0-4580-8fc5-e8ca888a1894@94.183.167.194:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402&sni=pl.srv.hiddenmedia.pw#[🇵🇼 PW] VLESS-Reality | src:sub-b39be53383

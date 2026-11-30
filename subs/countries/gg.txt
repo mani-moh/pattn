@@ -2,7 +2,6 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vless://e6552569-97ce-430c-a324-53ad1c546e05@38.207.172.59:28418?allowInsecure=1&sni=op.gg&flow=xtls-rprx-vision&fp=chrome&security=tls#[🇬🇬 GG] VLESS | src:ermaozi-get-subscribe
 vless://--DIGiV2RAY---@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#[🇬🇬 GG] VLESS-ws | src:0xradikal-all
 vless://-DIGiV2RAY@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#[🇬🇬 GG] VLESS-ws | src:0xradikal-all
 vless://DIGiV2RAY-@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#[🇬🇬 GG] VLESS-ws | src:0xradikal-all
