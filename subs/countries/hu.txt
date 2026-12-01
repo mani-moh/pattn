@@ -2,7 +2,6 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vless://c95e5004-5e09-1068-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=edge#[🇭🇺 HU] VLESS | src:ewecrow78-whitelist1
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@194.71.130.160:989#[🇭🇺 HU] SS | src:farid-karimi-mixed-iran
 vmess://eyJhZGQiOiAiMTg1LjEyOC4yNi43MCIsICJhaWQiOiA2NCwgImhvc3QiOiAid3d3Ljk2NDM3NjU4Lnh5eiIsICJpZCI6ICI0MTgwNDhhZi1hMjkzLTRiOTktOWIwYy05OGNhMzU4MGRkMjQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3BhdGgvMTkxMDE5MDcyOTI3IiwgInBvcnQiOiA0NDMsICJwcyI6ICJb8J+HrfCfh7ogSFVdIFZNZXNzLXdzIHwgc3JjOm1haGFua2Vud2F5LWZyZWVkb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 trojan://humanity@185.225.68.232:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#[🇭🇺 HU] Trojan-ws | src:0xradikal-all
