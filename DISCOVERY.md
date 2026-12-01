@@ -3,8 +3,8 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by PattN Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
 
-**Last Sync:** `2026-11-30 12:43:00 UTC`  
-**Total Channels Scanned:** `1333` | **Pending Queue:** `63` | **Active Discovered Feeds:** `86` | **Current Node Yield:** `10824`
+**Last Sync:** `2026-12-01 20:17:55 UTC`  
+**Total Channels Scanned:** `1373` | **Pending Queue:** `67` | **Active Discovered Feeds:** `86` | **Current Node Yield:** `10800`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
@@ -43,9 +43,9 @@
 
 ## 🧭 Discovery Queue & Exploration Horizon
 
-- Channels waiting for deep-inspection in next cycle: **63**
-- Unique query patterns synthesized: **177**
-- NVIDIA Nemotron API calls (last run / cumulative): **252** / **5640**
+- Channels waiting for deep-inspection in next cycle: **67**
+- Unique query patterns synthesized: **184**
+- NVIDIA Nemotron API calls (last run / cumulative): **221** / **5861**
 
 ---
 *Automated intelligence powered by PattN Pipeline*

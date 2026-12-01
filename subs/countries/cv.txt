@@ -2,8 +2,9 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
+vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://13001c5c-c691-4d64-a8ff-83084ff82d3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:0xradikal-all
-vless://9e4ef335-b06c-4d3f-934d-cfba5d8e3f38@angelvpn.angelmh.cv:2056?security=reality&encryption=none&pbk=6_I8zzMhaLX-Jc1Ve_ldSUE_9ZbrjF2Uk2UaASB6VUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws-dr.udemy.com&sid=81#[🇨🇻 CV] VLESS-Reality | src:0xradikal-all
+vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:12443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://e901dc50-5de5-4e7f-920d-9069a14dbd3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:0xradikal-all
+vless://9e4ef335-b06c-4d3f-934d-cfba5d8e3f38@angelvpn.angelmh.cv:2056?security=reality&encryption=none&pbk=6_I8zzMhaLX-Jc1Ve_ldSUE_9ZbrjF2Uk2UaASB6VUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws-dr.udemy.com&sid=81#[🇨🇻 CV] VLESS-Reality | src:solispirit-all
 vless://46cc3c41-1528-47b3-b817-ad2091f41618@angelvpn.angelmh.cv:10167?encryption=none&security=reality&sni=firefox.com&fp=chrome&pbk=YF5UerTbK1IHAZCMawGpXt0f3ify6AfS0_YxY5RrQEo&sid=4893&spx=%2F07ba117cc5f6a7f&type=xhttp&host=firefox.com&path=%2F&mode=stream-one&extra=%7B%22mode%22%3A%22stream-one%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D#[🇨🇻 CV] VLESS-Reality | src:lalatinahub-mineral
