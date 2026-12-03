@@ -3,8 +3,8 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by PattN Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
 
-**Last Sync:** `2026-12-01 20:17:55 UTC`  
-**Total Channels Scanned:** `1373` | **Pending Queue:** `67` | **Active Discovered Feeds:** `86` | **Current Node Yield:** `10800`
+**Last Sync:** `2026-12-03 01:27:51 UTC`  
+**Total Channels Scanned:** `1430` | **Pending Queue:** `6` | **Active Discovered Feeds:** `87` | **Current Node Yield:** `10824`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
@@ -19,7 +19,7 @@
 | 7 | `web:https://raw.githubusercontent.co` | **371** | 3 | [Open Feed](https://raw.githubusercontent.com/Ashollii/SubHarvest/main/output/configs.txt) | 🟢 Active |
 | 8 | `@shadowsocksm` | **252** | 8 | [Open Feed](https://t.me/s/shadowsocksm) | 🟢 Active |
 | 9 | `gh:0xAKIRAVX/DNC-VPN` | **243** | 1 | [Open Feed](https://raw.githubusercontent.com/0xAKIRAVX/DNC-VPN/main/sub.txt) | 🟢 Active |
-| 10 | `@eliv2ray` | **201** | 1 | [Open Feed](https://t.me/s/eliv2ray) | 🟢 Active |
+| 10 | `@eliv2ray` | **206** | 2 | [Open Feed](https://t.me/s/eliv2ray) | 🟢 Active |
 | 11 | `web:https://molido-sub.hidooch980.wo` | **182** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/1) | 🟢 Active |
 | 12 | `@meliproxyy` | **177** | 4 | [Open Feed](https://t.me/s/meliproxyy) | 🟢 Active |
 | 13 | `@v2ray_official` | **170** | 4 | [Open Feed](https://t.me/s/v2ray_official) | 🟢 Active |
@@ -39,13 +39,13 @@
 | 27 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/5) | 🟢 Active |
 | 28 | `@oneclickvpnkeys` | **81** | 4 | [Open Feed](https://t.me/s/oneclickvpnkeys) | 🟢 Active |
 | 29 | `gh:mehrtat/vless-collector` | **78** | 1 | [Open Feed](https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt) | 🟢 Active |
-| 30 | `@hope_net` | **76** | 2 | [Open Feed](https://t.me/s/hope_net) | 🟢 Active |
+| 30 | `@hope_net` | **76** | 3 | [Open Feed](https://t.me/s/hope_net) | 🟢 Active |
 
 ## 🧭 Discovery Queue & Exploration Horizon
 
-- Channels waiting for deep-inspection in next cycle: **67**
-- Unique query patterns synthesized: **184**
-- NVIDIA Nemotron API calls (last run / cumulative): **221** / **5861**
+- Channels waiting for deep-inspection in next cycle: **6**
+- Unique query patterns synthesized: **197**
+- NVIDIA Nemotron API calls (last run / cumulative): **244** / **6105**
 
 ---
 *Automated intelligence powered by PattN Pipeline*
