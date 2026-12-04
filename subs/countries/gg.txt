@@ -5,7 +5,5 @@
 vless://--DIGiV2RAY---@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#[🇬🇬 GG] VLESS-ws | src:0xradikal-all
 vless://-DIGiV2RAY@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#[🇬🇬 GG] VLESS-ws | src:0xradikal-all
 vless://DIGiV2RAY-@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#[🇬🇬 GG] VLESS-ws | src:0xradikal-all
-vless://e4cb2d9f-61ef-4738-a3f2-a8889cdf91e6@discord.gg:80?path=/&security=none&encryption=none&host=shhproxy-free.xn--85-pv2cl2k5x3fipr.org.&type=ws#[🇬🇬 GG] VLESS-ws | src:0xradikal-all
-vless://e6552569-97ce-430c-a324-53ad1c546e05@38.207.172.59:28418?encryption=none&flow=xtls-rprx-vision&security=reality&sni=op.gg&fp=chrome&pbk=mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA&sid=ddd21e20&type=tcp#[🇬🇬 GG] VLESS-Reality | src:0xradikal-all
 vless://439dbc9e-5519-40ae-9856-47070807d87a@discord.gg:2087?mode=gun&security=tls&encryption=none&alpn=h2%2Chttp%2F1.1&fp=chrome&type=grpc&serviceName=&sni=blog159.v2box.lol#[🇬🇬 GG] VLESS-grpc | src:elf2017spring-configshub
 vless://3ae3befb-22ca-4316-9a98-f5812b4a5c84@discord.gg:443?path=%2F&security=tls&encryption=none&alpn=h2%2Chttp%2F1.1&host=de.vpncustomize.Website&fp=chrome&type=ws&sni=de.vpncustomize.Website#[🇬🇬 GG] VLESS-ws | src:elf2017spring-configshub
