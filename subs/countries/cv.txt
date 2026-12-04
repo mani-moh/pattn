@@ -4,7 +4,6 @@
 
 vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://13001c5c-c691-4d64-a8ff-83084ff82d3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:0xradikal-all
-vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@92.6.167.167:8443?security=tls&fp=chrome&sni=oral.angelmh.cv#[🇨🇻 CV] VLESS | src:0xradikal-all
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:12443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
-vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:8443?Telegram=@VPsave,@VPsave,@VPsave,@VPsave,@VPsave,@VPsave,@VPsave&alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
+vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:8443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://e901dc50-5de5-4e7f-920d-9069a14dbd3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:0xradikal-all
