@@ -2,6 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.211:20082?security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#[✅] [🇪🇬 EG] VLESS-Reality | src:luxxuria-speed-tested
 ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@38.54.59.102:443#[✅] [🇪🇬 EG] SS | src:0xradikal-all
 ss://YWVzLTEyOC1nY206djgzdk8zMFdkclZSYnV2dUYyQXpTcmVGNVQyRlBxOW4=@38.54.59.78:16676#[🇪🇬 EG] SS | src:0xradikal-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ@38.54.59.107:990#[🇪🇬 EG] SS | src:sub-07d2577deb
