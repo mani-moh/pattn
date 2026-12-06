@@ -2060,6 +2060,82 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "tg-netfreedom0",
+      "name": "Telegram @netfreedom0",
+      "url": "https://t.me/s/netfreedom0",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-v2raxx",
+      "name": "Telegram @v2raxx",
+      "url": "https://t.me/s/v2raxx",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-ahbpanel",
+      "name": "Telegram @ahbpanel",
+      "url": "https://t.me/s/ahbpanel",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-e4cf32668b",
+      "name": "Discovered Sub (https://panel.sorcekade.ir:209...)",
+      "url": "https://panel.sorcekade.ir:2096/sub22-ahbvoltnetvpnstan-namehode-sub/djMsMTk4OCwxNzk2NDk1ODg5._9bcfzoJNhL1QfBu6_tFN6zWlgDVLIuiNwrBMgvRi6E",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-voltnetchannel2",
+      "name": "Telegram @voltnetchannel2",
+      "url": "https://t.me/s/voltnetchannel2",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-5ffd9981b8",
+      "name": "Discovered Sub (https://cdn.jsdelivr.net/gh/0x...)",
+      "url": "https://cdn.jsdelivr.net/gh/0xRadikal/Free-v2ray-Configs@main/all/configs_base64.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
     }
   ]
 }

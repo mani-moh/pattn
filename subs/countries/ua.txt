@@ -2,14 +2,29 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://4bb0426f-693f-4f70-aed4-3731034a9af9@179.254.190.38:7444?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs&sid=a20d3ed244c76426&sni=ua.overload.ovh#[✅] [🇺🇦 UA] VLESS-Reality | src:luxxuria-speed-tested | 157ms
 vless://bf443e4a-aa9e-4509-abf0-d0f6828d57be@178.95.170.115:2087?encryption=none&path=%2F4bc027a44532&security=none&type=ws#[🇺🇦 UA] VLESS-ws | src:0xradikal-all
 vless://bf443e4a-aa9e-4509-abf0-d0f6828d57be@178.95.170.83:2087?encryption=none&path=%2F4bc027a44532&security=none&type=ws#[🇺🇦 UA] VLESS-ws | src:0xradikal-all
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcityhall.com.ua:2053?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.if.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kiev.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+vmess://eyJhZGQiOiAiMi41OS4yMjMuNzIiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjJiZWRiYjk5LWFjYjItNGNmYi1iMzgxLWIzY2VhNTA0NWNmZiIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjkyMSIsICJwcyI6ICJb8J+HuvCfh6YgVUFdIFZNZXNzLXRjcCB8IHNyYzoweHJhZGlrYWwtYWxsIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.biz.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.cn.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kiev.ua:2053?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcityhall.com.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.ivano-frankivsk.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcitygovernment.com.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.kyiv.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.chernovtsy.ua:8443?security=tls#[🇺🇦 UA] Trojan | src:mahankenway-freedom
 ss://YWVzLTI1Ni1nY206Z3F0d0d1OWJWcmVKcUwzRlRIU1ZLR3p5@156.146.50.102:50695#[🇺🇦 UA] SS | src:farid-karimi-mixed-iran
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNeDZEenRRcVpiN2ozNEZkV2pFUg@37.19.218.197:8389#[🇺🇦 UA] SS | src:farid-karimi-mixed-iran
 trojan://humanity@173.242.51.189:443?security=tls&sni=www.cordweave.com#[🇺🇦 UA] Trojan | src:mahankenway-freedom
-vmess://eyJhZGQiOiAiMi41OS4yMjMuNzIiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjJiZWRiYjk5LWFjYjItNGNmYi1iMzgxLWIzY2VhNTA0NWNmZiIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjkyMSIsICJwcyI6ICJb8J+HuvCfh6YgVUFdIFZNZXNzLXRjcCB8IHNyYzoweHJhZGlrYWwtYWxsIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==
-vmess://eyJhZGQiOiAiM3NkZmd2Y3h4eC45MzgucHAudWEiLCAiYWlkIjogMCwgImhvc3QiOiAiM3NkZmd2Y3h4eC45MzgucHAudWEiLCAiaWQiOiAiMDIxMmZhYjUtZTkzYy00OTA0LWI3YTgtMTg3ZmQ1MzVmMzU0IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9QODc5bXRDb0hRcWFXTzY3cUVhTUlOWjEiLCAicG9ydCI6IDQ0MywgInBzIjogIlvwn4e68J+HpiBVQV0gVk1lc3Mtd3MgfCBzcmM6ZWxmMjAxN3NwcmluZy1jb25maWdzaHViIiwgInNuaSI6ICIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9
+vless://2bb8b13c-b3f0-2552-da05-d0929bfb36db@104.245.240.4:443?mode=auto&path=/&security=reality&encryption=none&pbk=skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU&fp=chrome&type=xhttp&sni=download.nvidia.com#[🇺🇦 UA] VLESS-Reality | src:0xradikal-all
 vless://4bec3709-0954-4173-ae59-3dee6cb8b961@91.192.158.251:2066?security=reality&encryption=none&pbk=84GM9QUTdTfTrhR-8loDOu7VA0LFW8X02vSvBQdsLAg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=google.com&sid=1b2a3f#[🇺🇦 UA] VLESS-Reality | src:0xradikal-all
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@213.111.148.137:443?encryption=none&security=tls&sni=eeeccc.ttttlefjljl.xyz&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=eeeccc.ttttlefjljl.xyz&path=%2Fimages#[🇺🇦 UA] VLESS-ws | src:0xradikal-all
+vmess://eyJhZGQiOiAiM3NkZmd2Y3h4eC45MzgucHAudWEiLCAiYWlkIjogMCwgImhvc3QiOiAiM3NkZmd2Y3h4eC45MzgucHAudWEiLCAiaWQiOiAiMDIxMmZhYjUtZTkzYy00OTA0LWI3YTgtMTg3ZmQ1MzVmMzU0IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9QODc5bXRDb0hRcWFXTzY3cUVhTUlOWjEiLCAicG9ydCI6IDQ0MywgInBzIjogIlvwn4e68J+HpiBVQV0gVk1lc3Mtd3MgfCBzcmM6ZWxmMjAxN3NwcmluZy1jb25maWdzaHViIiwgInNuaSI6ICIzc2RmZ3ZjeHh4LjkzOC5wcC51YSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiJ9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYWZhZDk2ODI2Yzc5ZGRk@163.171.137.76:47392#[🇺🇦 UA] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYWZhZDk2ODI2Yzc5ZGRk@163.171.137.76:47393#[🇺🇦 UA] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYWZhZDk2ODI2Yzc5ZGRk@163.171.137.76:47394#[🇺🇦 UA] SS | src:sub-07d2577deb
@@ -18,14 +33,13 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZDAwODRjNmU0NTAyYWI3@163.171.137.76:48436#[
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkMjdmYWVkOGE5Yjk4YmQw@163.171.137.72:11201#[🇺🇦 UA] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozMWQ5NmZhYjc2ZWE0MDA4@163.171.137.66:11201#[🇺🇦 UA] SS | src:sub-07d2577deb
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@185.164.175.81:19999#[🇺🇦 UA] SS | src:sub-07d2577deb
-vless://2bb8b13c-b3f0-2552-da05-d0929bfb36db@104.245.240.4:443?mode=auto&path=/&security=reality&encryption=none&pbk=skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU&fp=chrome&type=xhttp&sni=download.nvidia.com#[🇺🇦 UA] VLESS-Reality | src:0xradikal-all
-vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@213.111.148.137:443?host=eeeccc.ttttlefjljl.xyz&path=%2Fimages&security=tls&sni=eeeccc.ttttlefjljl.xyz&type=ws#[🇺🇦 UA] VLESS-ws | src:0xradikal-all
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.co.ua:8443?security=tls&headerType=none&fp=chrome&type=tcp&sni=207.148.100.75#[🇺🇦 UA] Trojan-tcp | src:elf2017spring-configshub
 trojan://@Geek_Spot@176.97.210.2:12882/?type=tcp#[🇺🇦 UA] Trojan-tcp | src:elf2017spring-configshub
 vless://387d6d9a-5594-4b2a-a60d-5b2cb1f57638@185.126.255.180:443?security=reality&encryption=none&pbk=AdkdFL1GILtsxWSOcwdB-budJOiw2cXac8eIPxYIokw&host=---@External_Net---@External_Net---@External_Net---@External_Net---@External_Net&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.speedtest.net#[🇺🇦 UA] VLESS-Reality | src:elf2017spring-configshub
 vless://@Geek_Spot@176.97.210.2:37589/?type=tcp&encryption=none#[🇺🇦 UA] VLESS-tcp | src:elf2017spring-configshub
 vless://d342d11e-d424-4583-b36e-524ab1f0afa4@141.101.120.100:2053?path=/telegram@V2ray_Alpha/?ed=2048&security=tls&encryption=none&host=1749734195126.wk.by.ktff.ssl.com.kokk.cn.aliyun.cdnktff.pp.ua&fp=chrome&type=ws&sni=1749734195126.wk.by.ktff.ssl.com.kokk.cn.aliyun.cdnktff.pp.ua#[🇺🇦 UA] VLESS-ws | src:elf2017spring-configshub
 vmess://eyJhZGQiOiAiMTc2Ljk3LjIxMC4yIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJAR2Vla19TcG90IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIvQEdlZWtfU3BvdCIsICJwb3J0IjogIjQ1MTQzIiwgInBzIjogIlvwn4e68J+HpiBVQV0gVk1lc3MtdGNwIHwgc3JjOmVsZjIwMTdzcHJpbmctY29uZmlnc2h1YiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJodHRwIiwgInYiOiAiMiJ9
+vless://b5d4af5d-2a55-4c29-804c-00c92f05a8e2@201.8.89.27:2053?security=tls&encryption=none&insecure=0&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=dunomu.com#[🇺🇦 UA] VLESS-tcp | src:sub-757c8dc370
 trojan://072f4db4-d89d-420d-9d9e-045ed8d5c9cc@104.21.57.88:443/?type=ws&path=%2FVEP415T5mby2DulPWRIwOavJd&security=tls&sni=10tyu.iran.pp.ua#[🇺🇦 UA] Trojan-ws | src:lalatinahub-mineral
 trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@mfa.gov.ua:2096/?type=ws&path=%2Fproxyip%3D210.61.97.241%3A81&security=tls&sni=cm3-bpg.filegear-sg.me#[🇺🇦 UA] Trojan-ws | src:lalatinahub-mineral
 trojan://2fec7227-9abe-46f2-af18-78302b836c45@104.21.30.167:443/?type=tcp&security=tls&sni=3y.2032.pp.ua#[🇺🇦 UA] Trojan-tcp | src:lalatinahub-mineral
@@ -161,8 +175,8 @@ vless://b92380e2-e03f-4861-856e-7c2373b04728@www.zsu.gov.ua:8880?security=none&t
 vless://2ced390a-4252-4541-8985-730f7a06bb45@www.gov.ua:8880?security=none&type=ws&path=/pyip=ProxyIP.US.CMLiussss.net&host=flat-butterfly-d503.411-d1e.workers.dev&packetEncoding=xudp&encryption=none#[🇺🇦 UA] VLESS-ws | src:leon406-subcrawler-vless
 vless://725c66a2-2bce-4a24-ba52-b4e2e7047076@www.gov.ua:8880?security=none&type=ws&path=/pyip=ProxyIP.SG.CMLiussss.net&host=rapid-base-6c9e.45-d79.workers.dev&packetEncoding=xudp&sni=www.gov.ua#[🇺🇦 UA] VLESS-ws | src:leon406-subcrawler-vless
 vless://599798e2-5eed-40f3-a5cf-cbda9a4baad1@www.zsu.gov.ua:443?encryption=none&security=tls&type=ws&path=%2F&sni=v6.bangfw.dpdns.org#[🇺🇦 UA] VLESS-ws | src:leon406-subcrawler-vless
-vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@mfa.gov.ua:443?encryption=none&security=tls&sni=xhttp2.azadnet5000.dpdns.org&fp=chrome&allowInsecure=0&alpn=h2%2Chttp%2F1.1&type=xhttp&host=xhttp2.azadnet5000.dpdns.org&path=%2F&mode=stream-one&proxyip=13.230.34.30#[🇺🇦 UA] VLESS-xhttp | src:sub-e087490803
 vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@mfa.gov.ua:443?encryption=none&security=tls&sni=xhttp1.azadnet5000.dpdns.org&fp=chrome&allowInsecure=0&alpn=h2%2Chttp%2F1.1&type=xhttp&host=xhttp1.azadnet5000.dpdns.org&path=%2F&mode=stream-one&proxyip=13.230.34.30#[🇺🇦 UA] VLESS-xhttp | src:sub-91e7322d6a
-vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@mfa.gov.ua:443?encryption=none&security=tls&sni=xhttp5.azadnet5000.dpdns.org&fp=chrome&allowInsecure=0&alpn=h2%2Chttp%2F1.1&type=xhttp&host=xhttp5.azadnet5000.dpdns.org&path=%2F&mode=stream-one&proxyip=13.230.34.30#[🇺🇦 UA] VLESS-xhttp | src:sub-224d8a5711
 vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@mfa.gov.ua:443?encryption=none&security=tls&sni=xhttp3.azadnet5000.dpdns.org&fp=chrome&allowInsecure=0&alpn=h2%2Chttp%2F1.1&type=xhttp&host=xhttp3.azadnet5000.dpdns.org&path=%2F&mode=stream-one&proxyip=13.230.34.30#[🇺🇦 UA] VLESS-xhttp | src:sub-f271fb0dcc
 vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@mfa.gov.ua:443?encryption=none&security=tls&sni=xhttp4.azadnet5000.dpdns.org&fp=chrome&allowInsecure=0&alpn=h2%2Chttp%2F1.1&type=xhttp&host=xhttp4.azadnet5000.dpdns.org&path=%2F&mode=stream-one&proxyip=13.230.34.30#[🇺🇦 UA] VLESS-xhttp | src:sub-4838fdb932
+vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@mfa.gov.ua:443?encryption=none&security=tls&sni=xhttp2.azadnet5000.dpdns.org&fp=chrome&allowInsecure=0&alpn=h2%2Chttp%2F1.1&type=xhttp&host=xhttp2.azadnet5000.dpdns.org&path=%2F&mode=stream-one&proxyip=13.230.34.30#[🇺🇦 UA] VLESS-xhttp | src:sub-e087490803
+vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@mfa.gov.ua:443?encryption=none&security=tls&sni=xhttp5.azadnet5000.dpdns.org&fp=chrome&allowInsecure=0&alpn=h2%2Chttp%2F1.1&type=xhttp&host=xhttp5.azadnet5000.dpdns.org&path=%2F&mode=stream-one&proxyip=13.230.34.30#[🇺🇦 UA] VLESS-xhttp | src:sub-224d8a5711
