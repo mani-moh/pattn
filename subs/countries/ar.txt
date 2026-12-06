@@ -2,6 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&host=bbz1x6eau6gs.88bahpu62r.workers.dev&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&fp=chrome&encryption=none#[✅] [🇦🇷 AR] VLESS-ws | src:0xradikal-all | 101ms
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0ZjI2ZDhiYjU5M2E1ZmM1@154.205.154.200:11201#[🇦🇷 AR] SS | src:lalatinahub-mineral
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1Yjk3ODA0N2I0N2Y3ZWFi@154.205.154.184:11201#[🇦🇷 AR] SS | src:sub-07d2577deb
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw%3D%3D@190.103.176.32:989#[🇦🇷 AR] SS | src:sub-07d2577deb
@@ -9,3 +10,6 @@ vless://d8dd94fd-540e-461d-b5d4-acebef02c22a@147.45.196.103:34045?type=tcp&heade
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4dGFMNENueUczU0g1RUVzN1BFNzVj@190.103.176.123:8443#[🇦🇷 AR] SS | src:lalatinahub-mineral
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ@190.103.176.32:990#[🇦🇷 AR] SS | src:lalatinahub-mineral
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@38.54.45.129:990#[🇦🇷 AR] SS | src:lalatinahub-mineral
+vless://50414e45-4c5f-5a45-5553-5a447647929f@188.114.98.0:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&host=bbz1x6eau6gs.88bahpu62r.workers.dev&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&fp=unsafe&encryption=none&insecure=0&allowInsecure=0&packetEncoding=xudp&cs=TLS_AES_128_GCM_SHA256%3ATLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3AECDHE-ECDSA-AES128-GCM-SHA256%3AECDHE-RSA-AES128-GCM-SHA256&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22length%22%3A%2210-20%22%2C%22delay%22%3A%2210-20%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22length%22%3A%221-3%22%2C%22delay%22%3A%225%22%7D%7D%5D%7D#[✅] [🇦🇷 AR] VLESS-ws [PattN F&F] | src:0xradikal-all
+vless://50414e45-4c5f-5a45-5553-5a447647929f@[2a06:98c1:3120::7]:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&host=bbz1x6eau6gs.88bahpu62r.workers.dev&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&fp=hellochrome_120&encryption=none&insecure=0&allowInsecure=0&packetEncoding=xudp&dialMode=oob.0#[✅] [🇦🇷 AR] VLESS-ws [PattN IPv6-OOB] | src:0xradikal-all
+vless://50414e45-4c5f-5a45-5553-5a447647929f@127.0.0.1:40443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&host=bbz1x6eau6gs.88bahpu62r.workers.dev&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&fp=chrome&encryption=none&insecure=0&allowInsecure=0&packetEncoding=xudp#[✅] [🇦🇷 AR] VLESS-ws [PattN SNI-Spoof] | src:0xradikal-all
