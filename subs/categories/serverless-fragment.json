@@ -6,7 +6,7 @@
       "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
       "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
     },
-    "remarks": "Serverless-v67-fragA",
+    "remarks": "Serverless-v68-fragA",
     "version": {
       "min": "26.11.23"
     },
@@ -35,17 +35,17 @@
           "2a06:98c1:3122::",
           "2a06:98c1:3101::6812:202f",
           "2a06:98c1:3123::",
-          "188.114.97.4"
+          "188.114.99.0"
         ],
         "cloudflare.redirect": [
           "2606:4700:4408::ac40:9bd1",
           "2a06:98c1:3122::",
           "2a06:98c1:3101::6812:202f",
           "2a06:98c1:3123::",
-          "188.114.97.4"
+          "188.114.99.0"
         ],
         "x.redirect": [
-          "188.114.97.4"
+          "188.114.99.0"
         ]
       },
       "servers": [
@@ -845,7 +845,7 @@
       "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
       "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
     },
-    "remarks": "Serverless-v67-fragB",
+    "remarks": "Serverless-v68-fragB",
     "version": {
       "min": "26.11.23"
     },
@@ -874,17 +874,17 @@
           "2a06:98c1:3122::",
           "2a06:98c1:3101::6812:202f",
           "2a06:98c1:3123::",
-          "188.114.97.4"
+          "188.114.99.0"
         ],
         "cloudflare.redirect": [
           "2606:4700:4408::ac40:9bd1",
           "2a06:98c1:3122::",
           "2a06:98c1:3101::6812:202f",
           "2a06:98c1:3123::",
-          "188.114.97.4"
+          "188.114.99.0"
         ],
         "x.redirect": [
-          "188.114.97.4"
+          "188.114.99.0"
         ]
       },
       "servers": [
@@ -1684,7 +1684,7 @@
       "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
       "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
     },
-    "remarks": "Serverless-v67-oob",
+    "remarks": "Serverless-v68-oob",
     "version": {
       "min": "26.11.23"
     },
@@ -1713,17 +1713,17 @@
           "2a06:98c1:3122::",
           "2a06:98c1:3101::6812:202f",
           "2a06:98c1:3123::",
-          "188.114.97.4"
+          "188.114.99.0"
         ],
         "cloudflare.redirect": [
           "2606:4700:4408::ac40:9bd1",
           "2a06:98c1:3122::",
           "2a06:98c1:3101::6812:202f",
           "2a06:98c1:3123::",
-          "188.114.97.4"
+          "188.114.99.0"
         ],
         "x.redirect": [
-          "188.114.97.4"
+          "188.114.99.0"
         ]
       },
       "servers": [
@@ -2592,7 +2592,7 @@
     }
   },
   {
-    "remarks": "🇨🇦 | 23.162.200.198:18000 162ms 27.7Mbps",
+    "remarks": "🇺🇸 | 84.17.41.2:18000 219ms n/a",
     "log": {
       "loglevel": "warning"
     },
@@ -2634,7 +2634,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "23.162.200.198",
+              "address": "84.17.41.2",
               "port": 18000,
               "users": [
                 {
@@ -2695,7 +2695,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 45.86.51.18:19999 171ms 245.2Mbps",
+    "remarks": "🇺🇸 | 169.197.142.22:18000 222ms 9.9Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -2733,23 +2733,30 @@
     ],
     "outbounds": [
       {
-        "protocol": "shadowsocks",
+        "protocol": "vmess",
         "settings": {
-          "servers": [
+          "vnext": [
             {
-              "address": "45.86.51.18",
-              "port": 19999,
-              "method": "aes-256-gcm",
-              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+              "address": "169.197.142.22",
+              "port": 18000,
+              "users": [
+                {
+                  "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
             }
           ]
         },
-        "tag": "proxy",
         "streamSettings": {
+          "network": "tcp",
+          "security": "none",
           "sockopt": {
             "dialerProxy": "entry"
           }
-        }
+        },
+        "tag": "proxy"
       },
       {
         "protocol": "vmess",
@@ -2791,7 +2798,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 185.230.230.18:19999 174ms 149.1Mbps",
+    "remarks": "🇺🇸 | 84.17.41.2:18000 537ms n/a",
     "log": {
       "loglevel": "warning"
     },
@@ -2829,36 +2836,17 @@
     ],
     "outbounds": [
       {
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "185.230.230.18",
-              "port": 19999,
-              "method": "aes-256-gcm",
-              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-            }
-          ]
-        },
-        "tag": "proxy",
-        "streamSettings": {
-          "sockopt": {
-            "dialerProxy": "entry"
-          }
-        }
-      },
-      {
         "protocol": "vmess",
         "settings": {
           "vnext": [
             {
-              "address": "67.220.85.46",
+              "address": "84.17.41.2",
               "port": 18000,
               "users": [
                 {
                   "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
                   "alterId": 0,
-                  "security": "aes-128-gcm"
+                  "security": "none"
                 }
               ]
             }
@@ -2866,7 +2854,24 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "none"
+          "security": "none",
+          "sockopt": {
+            "dialerProxy": "entry"
+          }
+        },
+        "tag": "proxy"
+      },
+      {
+        "protocol": "shadowsocks",
+        "settings": {
+          "servers": [
+            {
+              "address": "82.38.31.186",
+              "port": 8080,
+              "method": "chacha20-ietf-poly1305",
+              "password": "k1dBOmOB4oqi7Ump37a1bQ"
+            }
+          ]
         },
         "tag": "entry"
       },
