@@ -4,11 +4,8 @@
 
 vless://3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07@xray-bzvhnc.cranl.net:443?encryption=none&security=tls&sni=xray-bzvhnc.cranl.net&type=ws&host=xray-bzvhnc.cranl.net&path=%2Fvless#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.71.244.49:989#[🇸🇮 SI] SS | src:farid-karimi-mixed-iran
-vless://7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370@xray-c02-3pkt1e.cranl.net:443?encryption=none&security=tls&sni=xray-c02-3pkt1e.cranl.net&fp=chrome&type=ws&host=xray-c02-3pkt1e.cranl.net&path=%2Fvless#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
-vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
-vless://69e67b28-2e41-4ded-b66e-5a1bba9d4cfd@109.224.231.4:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-dd2e-69e6-ilg7rc.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-dd2e-69e6-ilg7rc.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
-vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
-vless://69e67b28-2e41-4ded-b66e-5a1bba9d4cfd@wallweb-dd2e-69e6-ilg7rc.cranl.net:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-dd2e-69e6-ilg7rc.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-dd2e-69e6-ilg7rc.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
+vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
+vless://69e67b28-2e41-4ded-b66e-5a1bba9d4cfd@109.224.231.4:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-dd2e-69e6-ilg7rc.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-dd2e-69e6-ilg7rc.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
 vless://08c7f096-d057-4d53-82fd-c739d372887b@92.60.70.36:2053/?type=tcp&encryption=none&flow=#[🇸🇮 SI] VLESS-tcp | src:sub-07d2577deb
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw%3D%3D@91.132.94.200:989#[🇸🇮 SI] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIZkFpeXJkRmJLSnVLSVFrR2p2SnJERmVmbUg4WURTQw@45.83.131.43:443#[🇸🇮 SI] SS | src:lalatinahub-mineral

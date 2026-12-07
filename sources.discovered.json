@@ -2136,6 +2136,31 @@
         "subscription"
       ],
       "enabled": true
+    },
+    {
+      "id": "sub-97dbed4463",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/masir-sefid/Sub/main/@Masir_Sefid.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-masir_sefid",
+      "name": "Telegram @masir_sefid",
+      "url": "https://t.me/s/masir_sefid",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
