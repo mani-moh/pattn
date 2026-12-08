@@ -3,8 +3,8 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by PattN Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
 
-**Last Sync:** `2026-12-07 12:34:44 UTC`  
-**Total Channels Scanned:** `1667` | **Pending Queue:** `8` | **Active Discovered Feeds:** `90` | **Current Node Yield:** `20348`
+**Last Sync:** `2026-12-08 14:24:42 UTC`  
+**Total Channels Scanned:** `1682` | **Pending Queue:** `1` | **Active Discovered Feeds:** `91` | **Current Node Yield:** `20558`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
@@ -23,29 +23,29 @@
 | 11 | `@soskeynet` | **179** | 4 | [Open Feed](https://t.me/s/soskeynet) | 🟢 Active |
 | 12 | `@soskeynets` | **178** | 5 | [Open Feed](https://t.me/s/soskeynets) | 🟢 Active |
 | 13 | `@meliproxyy` | **171** | 6 | [Open Feed](https://t.me/s/meliproxyy) | 🟢 Active |
-| 14 | `@farazv2ray` | **158** | 8 | [Open Feed](https://t.me/s/farazv2ray) | 🟢 Active |
-| 15 | `@v2cnf` | **155** | 8 | [Open Feed](https://t.me/s/v2cnf) | 🟢 Active |
-| 16 | `@v2ray_confiig` | **142** | 6 | [Open Feed](https://t.me/s/v2ray_confiig) | 🟢 Active |
-| 17 | `@shh_proxy` | **123** | 3 | [Open Feed](https://t.me/s/shh_proxy) | 🟢 Active |
-| 18 | `@oneclickvpnkeys` | **121** | 6 | [Open Feed](https://t.me/s/oneclickvpnkeys) | 🟢 Active |
-| 19 | `@v2ray_official` | **110** | 6 | [Open Feed](https://t.me/s/v2ray_official) | 🟢 Active |
-| 20 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/2) | 🟢 Active |
-| 21 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/3) | 🟢 Active |
-| 22 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/4) | 🟢 Active |
-| 23 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/5) | 🟢 Active |
-| 24 | `@free1_vpn` | **88** | 8 | [Open Feed](https://t.me/s/free1_vpn) | 🟢 Active |
-| 25 | `@vpn_ceenter` | **81** | 6 | [Open Feed](https://t.me/s/vpn_ceenter) | 🟢 Active |
-| 26 | `@v2ray1_ng` | **79** | 8 | [Open Feed](https://t.me/s/v2ray1_ng) | 🟢 Active |
-| 27 | `gh:mehrtat/vless-collector` | **78** | 1 | [Open Feed](https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt) | 🟢 Active |
-| 28 | `@hope_net` | **78** | 4 | [Open Feed](https://t.me/s/hope_net) | 🟢 Active |
-| 29 | `@v2rayngvpn` | **76** | 10 | [Open Feed](https://t.me/s/v2rayngvpn) | 🟢 Active |
+| 14 | `@proxy_online_net` | **167** | 1 | [Open Feed](https://t.me/s/proxy_online_net) | 🟢 Active |
+| 15 | `@farazv2ray` | **158** | 8 | [Open Feed](https://t.me/s/farazv2ray) | 🟢 Active |
+| 16 | `@v2cnf` | **155** | 8 | [Open Feed](https://t.me/s/v2cnf) | 🟢 Active |
+| 17 | `@v2ray_confiig` | **142** | 6 | [Open Feed](https://t.me/s/v2ray_confiig) | 🟢 Active |
+| 18 | `@shh_proxy` | **123** | 3 | [Open Feed](https://t.me/s/shh_proxy) | 🟢 Active |
+| 19 | `@oneclickvpnkeys` | **121** | 6 | [Open Feed](https://t.me/s/oneclickvpnkeys) | 🟢 Active |
+| 20 | `@v2ray_official` | **110** | 6 | [Open Feed](https://t.me/s/v2ray_official) | 🟢 Active |
+| 21 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/2) | 🟢 Active |
+| 22 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/3) | 🟢 Active |
+| 23 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/4) | 🟢 Active |
+| 24 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/5) | 🟢 Active |
+| 25 | `@free1_vpn` | **88** | 8 | [Open Feed](https://t.me/s/free1_vpn) | 🟢 Active |
+| 26 | `@vpn_ceenter` | **81** | 6 | [Open Feed](https://t.me/s/vpn_ceenter) | 🟢 Active |
+| 27 | `@v2ray1_ng` | **79** | 8 | [Open Feed](https://t.me/s/v2ray1_ng) | 🟢 Active |
+| 28 | `gh:mehrtat/vless-collector` | **78** | 1 | [Open Feed](https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt) | 🟢 Active |
+| 29 | `@hope_net` | **78** | 4 | [Open Feed](https://t.me/s/hope_net) | 🟢 Active |
 | 30 | `@tootffarangi` | **73** | 6 | [Open Feed](https://t.me/s/tootffarangi) | 🟢 Active |
 
 ## 🧭 Discovery Queue & Exploration Horizon
 
-- Channels waiting for deep-inspection in next cycle: **8**
-- Unique query patterns synthesized: **225**
-- NVIDIA Nemotron API calls (last run / cumulative): **206** / **7139**
+- Channels waiting for deep-inspection in next cycle: **1**
+- Unique query patterns synthesized: **239**
+- NVIDIA Nemotron API calls (last run / cumulative): **226** / **7365**
 
 ---
 *Automated intelligence powered by PattN Pipeline*

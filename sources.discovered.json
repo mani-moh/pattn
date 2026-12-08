@@ -2161,6 +2161,32 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "tg-proxy_online_net",
+      "name": "Telegram @proxy_online_net",
+      "url": "https://t.me/s/proxy_online_net",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-configyab_free2",
+      "name": "Telegram @configyab_free2",
+      "url": "https://t.me/s/configyab_free2",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }

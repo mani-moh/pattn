@@ -2,6 +2,9 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://69e67b28-2e41-4ded-b66e-5a1bba9d4cfd@wallweb-dd2e-69e6-ilg7rc.cranl.net:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-dd2e-69e6-ilg7rc.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-dd2e-69e6-ilg7rc.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
+vless://69e67b28-2e41-4ded-b66e-5a1bba9d4cfd@109.224.231.4:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-dd2e-69e6-ilg7rc.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-dd2e-69e6-ilg7rc.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
+vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#[🇸🇮 SI] VLESS-ws | src:0xradikal-all
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.71.244.49:989#[🇸🇮 SI] SS | src:farid-karimi-mixed-iran
 vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:443?encryption=none&security=tls&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&path=%2Fvless#[🇸🇮 SI] VLESS-ws | src:heliataromi-confighub-mixed
 vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?encryption=none&security=tls&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&path=%2Fvless#[🇸🇮 SI] VLESS-ws | src:heliataromi-confighub-mixed
