@@ -2,7 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.191.29:443?mode=auto&path=/hu1&security=reality&encryption=none&pbk=msDTRAK9QO184QF4acSlPhN3Zve00pbblTiPpQh7eXg&host=hu1.source-open.cc&fp=chrome&type=xhttp&sni=hu1.source-open.cc#[✅] [🇭🇺 HU] VLESS-Reality | src:0xradikal-all | 100ms
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.191.29:443?mode=auto&path=/hu1&security=reality&encryption=none&pbk=msDTRAK9QO184QF4acSlPhN3Zve00pbblTiPpQh7eXg&host=hu1.source-open.cc&fp=chrome&type=xhttp&sni=hu1.source-open.cc#[✅] [🇭🇺 HU] VLESS-Reality | src:0xradikal-all | 115ms
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@194.71.130.160:989#[🇭🇺 HU] SS | src:farid-karimi-mixed-iran
 vmess://eyJhZGQiOiAiMTg1LjEyOC4yNi43MCIsICJhaWQiOiA2NCwgImhvc3QiOiAid3d3Ljk2NDM3NjU4Lnh5eiIsICJpZCI6ICI0MTgwNDhhZi1hMjkzLTRiOTktOWIwYy05OGNhMzU4MGRkMjQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3BhdGgvMTkxMDE5MDcyOTI3IiwgInBvcnQiOiA0NDMsICJwcyI6ICJb8J+HrfCfh7ogSFVdIFZNZXNzLXdzIHwgc3JjOm1haGFua2Vud2F5LWZyZWVkb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 trojan://humanity@185.225.68.232:443?path=/assignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#[🇭🇺 HU] Trojan-ws | src:0xradikal-all

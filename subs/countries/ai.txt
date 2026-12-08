@@ -2,6 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://903cbea5-278a-4f9b-b841-e97077d94633@66.33.22.238:49194?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=oho2ZfrpJKDlXr9w4VsAE-61QJLG_y070pOMvEzHzyY&fp=chrome&spx=%2F65252048ef0ebb8&type=xhttp&sni=yellow.ai&sid=6b58f6#[🇦🇮 AI] VLESS-Reality | src:farid-karimi-vless-iran
 vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@176.126.122.168:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=melious.ai#[🇦🇮 AI] VLESS-Reality | src:0xradikal-all
 vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@[2a03:90c0:382:1::38f]:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=melious.ai#[🇦🇮 AI] VLESS-Reality | src:0xradikal-all
 vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@crewmen-grittier.freevideochats.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=melious.ai#[🇦🇮 AI] VLESS-Reality | src:0xradikal-all
