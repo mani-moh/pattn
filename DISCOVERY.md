@@ -3,8 +3,8 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by PattN Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
 
-**Last Sync:** `2026-12-08 14:24:42 UTC`  
-**Total Channels Scanned:** `1682` | **Pending Queue:** `1` | **Active Discovered Feeds:** `91` | **Current Node Yield:** `20558`
+**Last Sync:** `2026-12-09 15:57:27 UTC`  
+**Total Channels Scanned:** `1694` | **Pending Queue:** `0` | **Active Discovered Feeds:** `90` | **Current Node Yield:** `20681`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
@@ -34,18 +34,18 @@
 | 22 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/3) | 🟢 Active |
 | 23 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/4) | 🟢 Active |
 | 24 | `web:https://molido-sub.hidooch980.wo` | **91** | 2 | [Open Feed](https://molido-sub.hidooch980.workers.dev/sub/5) | 🟢 Active |
-| 25 | `@free1_vpn` | **88** | 8 | [Open Feed](https://t.me/s/free1_vpn) | 🟢 Active |
-| 26 | `@vpn_ceenter` | **81** | 6 | [Open Feed](https://t.me/s/vpn_ceenter) | 🟢 Active |
+| 25 | `@vpn_ceenter` | **81** | 6 | [Open Feed](https://t.me/s/vpn_ceenter) | 🟢 Active |
+| 26 | `@mtproxy22_v2ray` | **80** | 9 | [Open Feed](https://t.me/s/mtproxy22_v2ray) | 🟢 Active |
 | 27 | `@v2ray1_ng` | **79** | 8 | [Open Feed](https://t.me/s/v2ray1_ng) | 🟢 Active |
-| 28 | `gh:mehrtat/vless-collector` | **78** | 1 | [Open Feed](https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt) | 🟢 Active |
-| 29 | `@hope_net` | **78** | 4 | [Open Feed](https://t.me/s/hope_net) | 🟢 Active |
+| 28 | `@hope_net` | **79** | 5 | [Open Feed](https://t.me/s/hope_net) | 🟢 Active |
+| 29 | `gh:mehrtat/vless-collector` | **78** | 1 | [Open Feed](https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt) | 🟢 Active |
 | 30 | `@tootffarangi` | **73** | 6 | [Open Feed](https://t.me/s/tootffarangi) | 🟢 Active |
 
 ## 🧭 Discovery Queue & Exploration Horizon
 
-- Channels waiting for deep-inspection in next cycle: **1**
+- Channels waiting for deep-inspection in next cycle: **0**
 - Unique query patterns synthesized: **239**
-- NVIDIA Nemotron API calls (last run / cumulative): **226** / **7365**
+- NVIDIA Nemotron API calls (last run / cumulative): **192** / **7557**
 
 ---
 *Automated intelligence powered by PattN Pipeline*

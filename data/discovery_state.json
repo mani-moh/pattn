@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": 1796739882,
+  "last_updated": 1796831847,
   "queries_executed": [
     "site:t.me \"vless://\" reality",
     "site:t.me \"vmess://\" OR \"trojan://\" iran",
@@ -242,9 +242,7 @@
     "gh:filename:sub.txt OR filename:config.txt OR filename:nodes.txt OR filename:proxies.txt OR filename:servers.txt OR filename:links.txt OR filename:subscription.txt (vless OR hysteria2 OR trojan OR vmess OR reality OR tuic) (free OR public OR daily OR auto OR aggregate) pushed:>2025-01-01 sort:updated-desc -user:cyrusalbert -user:raydikalx -user:azadnet -user:shadowsocksm",
     "gh:topic:subscription-converter OR topic:config-converter OR topic:proxy-formatter OR topic:node-validator OR topic:proxy-checker OR topic:config-generator (vless OR hysteria2 OR trojan OR vmess OR reality OR tuic) (sing-box OR clash-meta OR v2rayNG OR nekoray OR hiddify) stars:>1 pushed:>2025-01-01 sort:updated-desc language:Python,Go,JavaScript,TypeScript,Rust fork:true -user:cyrusalbert -user:raydikalx -user:azadnet -user:shadowsocksm"
   ],
-  "candidate_queue": [
-    "menegerdanu"
-  ],
+  "candidate_queue": [],
   "candidate_scores": {
     "configshub": 1,
     "configshub2": 2,
@@ -3697,7 +3695,27 @@
     "baza221": 1,
     "storage": 1,
     "mooz": 1,
-    "menegerdanu": 1
+    "menegerdanu": 1,
+    "nufilter": 1,
+    "cloudvpnchannel": 6,
+    "vpnwedbaz": 6,
+    "usyy": 1,
+    "usfree1": 6,
+    "zdyz2": 1,
+    "v2raxx_bot": 1,
+    "cloudvpnsupport": 8,
+    "cloudvpn_tgbot": 8,
+    "cloudvpnvip": 7,
+    "nufilter_vip_bot": 3,
+    "freeappnfvpnbot": 6,
+    "shokhaib_bot": 1,
+    "site": 1,
+    "kazartip": 1,
+    "pass": 1,
+    "germantwo": 1,
+    "32831f83b52565c1": 1,
+    "fastus": 1,
+    "nod4": 1
   },
   "visited_channels": [
     "configshub",
@@ -5381,7 +5399,19 @@
     "proxyonlineconfigbot",
     "mtpro_xyz_bot",
     "mtpro_xyz",
-    "baza221"
+    "baza221",
+    "cloudvpnchannel",
+    "vpnwedbaz",
+    "usfree1",
+    "nufilter",
+    "v2raxx_bot",
+    "cloudvpnsupport",
+    "cloudvpn_tgbot",
+    "cloudvpnvip",
+    "freeappnfvpnbot",
+    "nufilter_vip_bot",
+    "fastus",
+    "nod4"
   ],
   "rejected_channels": [
     "lava",
@@ -7009,7 +7039,16 @@
     "4263735de24626gem",
     "login",
     "beta",
-    "mooz"
+    "mooz",
+    "menegerdanu",
+    "usyy",
+    "zdyz2",
+    "shokhaib_bot",
+    "site",
+    "kazartip",
+    "pass",
+    "germantwo",
+    "32831f83b52565c1"
   ],
   "visited_urls": [
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/sub.txt",
@@ -7278,7 +7317,8 @@
     "https://mmmdpenel.lunexang.site:8000/sub/djMsMTI4MiwxNzg3NTkwNzk3.tT8jqee6ge9JakF9mRJvF76jpsrV0k-DZ1q0gtbnSD4",
     "https://mmmdpenel.lunexang.site:8000/sub/djMsMTI5NiwxNzg3NTk0OTQ4.O9JWd7_QOq_1G_3mGwNX-ziqn7DAX1Qvci3WfF20y9E",
     "https://mmmdpenel.lunexang.site:8000/sub/djMsMTIzMSwxNzg3NTYzODAy.bqfdPrasDXCn4fuHvoMsp8wgSEEfrmaBhtYchAaGonw",
-    "https://mmmdpenel.lunexang.site:8000/sub/djMsMTIyOSwxNzg3NTYzNTcx.xemx3I5ETcIeab7_LAfq18w3l_-8WQb5ovHLTsyx6Ro"
+    "https://mmmdpenel.lunexang.site:8000/sub/djMsMTIyOSwxNzg3NTYzNTcx.xemx3I5ETcIeab7_LAfq18w3l_-8WQb5ovHLTsyx6Ro",
+    "https://panel.darvaze-mamad.ir:8000/sub/djMsMTEsMTc5Njc5NDE1MQ.PTuoSpHsLEsAFp_LZruJfFkKPyo2sxRiD59_ox0AOH8"
   ],
   "sources_metadata": {
     "gh-731be4b5c4": {
@@ -9207,10 +9247,10 @@
     },
     "mamad1vpn": {
       "handle": "mamad1vpn",
-      "last_checked": 1796552818,
-      "last_nodes_yield": 29,
-      "total_nodes_yield": 217,
-      "checks_count": 8,
+      "last_checked": 1796830157,
+      "last_nodes_yield": 47,
+      "total_nodes_yield": 264,
+      "checks_count": 9,
       "is_active": true,
       "sub_url": "https://t.me/s/mamad1vpn",
       "oldest_post_id": 1
@@ -9289,33 +9329,33 @@
     },
     "mtproxy22_v2ray": {
       "handle": "mtproxy22_v2ray",
-      "last_checked": 1796552840,
-      "last_nodes_yield": 49,
-      "total_nodes_yield": 468,
-      "checks_count": 8,
+      "last_checked": 1796830223,
+      "last_nodes_yield": 80,
+      "total_nodes_yield": 548,
+      "checks_count": 9,
       "is_active": true,
       "sub_url": "https://t.me/s/mtproxy22_v2ray",
-      "oldest_post_id": 3113
+      "oldest_post_id": 3093
     },
     "free1_vpn": {
       "handle": "free1_vpn",
-      "last_checked": 1796553217,
-      "last_nodes_yield": 88,
-      "total_nodes_yield": 895,
-      "checks_count": 8,
+      "last_checked": 1796831314,
+      "last_nodes_yield": 72,
+      "total_nodes_yield": 967,
+      "checks_count": 9,
       "is_active": true,
       "sub_url": "https://t.me/s/free1_vpn",
-      "oldest_post_id": 21257
+      "oldest_post_id": 21182
     },
     "flyv2ray": {
       "handle": "flyv2ray",
-      "last_checked": 1796553237,
-      "last_nodes_yield": 24,
-      "total_nodes_yield": 288,
-      "checks_count": 8,
+      "last_checked": 1796831389,
+      "last_nodes_yield": 31,
+      "total_nodes_yield": 319,
+      "checks_count": 9,
       "is_active": true,
       "sub_url": "https://t.me/s/flyv2ray",
-      "oldest_post_id": 15921
+      "oldest_post_id": 15898
     },
     "warpplus": {
       "handle": "warpplus",
@@ -9929,23 +9969,23 @@
     },
     "privatevpns": {
       "handle": "privatevpns",
-      "last_checked": 1796552887,
+      "last_checked": 1796830384,
       "last_nodes_yield": 20,
-      "total_nodes_yield": 151,
-      "checks_count": 7,
+      "total_nodes_yield": 171,
+      "checks_count": 8,
       "is_active": true,
       "sub_url": "https://t.me/s/privatevpns",
-      "oldest_post_id": 26318
+      "oldest_post_id": 26284
     },
     "bored_vpn": {
       "handle": "bored_vpn",
-      "last_checked": 1796553131,
-      "last_nodes_yield": 32,
-      "total_nodes_yield": 232,
-      "checks_count": 7,
+      "last_checked": 1796831058,
+      "last_nodes_yield": 52,
+      "total_nodes_yield": 284,
+      "checks_count": 8,
       "is_active": true,
       "sub_url": "https://t.me/s/bored_vpn",
-      "oldest_post_id": 8523
+      "oldest_post_id": 8501
     },
     "paskoocheh": {
       "handle": "paskoocheh",
@@ -10119,23 +10159,23 @@
     },
     "givevpn": {
       "handle": "givevpn",
-      "last_checked": 1796553159,
-      "last_nodes_yield": 31,
-      "total_nodes_yield": 402,
-      "checks_count": 7,
+      "last_checked": 1796831203,
+      "last_nodes_yield": 54,
+      "total_nodes_yield": 456,
+      "checks_count": 8,
       "is_active": true,
       "sub_url": "https://t.me/s/givevpn",
-      "oldest_post_id": 25384
+      "oldest_post_id": 25356
     },
     "vpn_click": {
       "handle": "vpn_click",
-      "last_checked": 1796553210,
-      "last_nodes_yield": 31,
-      "total_nodes_yield": 402,
-      "checks_count": 7,
+      "last_checked": 1796831225,
+      "last_nodes_yield": 43,
+      "total_nodes_yield": 445,
+      "checks_count": 8,
       "is_active": true,
       "sub_url": "https://t.me/s/vpn_click",
-      "oldest_post_id": 18164
+      "oldest_post_id": 18136
     },
     "miaan_helpline_bot": {
       "handle": "miaan_helpline_bot",
@@ -11804,13 +11844,13 @@
     },
     "frog_v2ray": {
       "handle": "frog_v2ray",
-      "last_checked": 1796552241,
+      "last_checked": 1796827366,
       "last_nodes_yield": 20,
-      "total_nodes_yield": 298,
-      "checks_count": 6,
+      "total_nodes_yield": 318,
+      "checks_count": 7,
       "is_active": true,
       "sub_url": "https://t.me/s/frog_v2ray",
-      "oldest_post_id": 47568
+      "oldest_post_id": 47548
     },
     "update_releases": {
       "handle": "update_releases",
@@ -11898,13 +11938,13 @@
     },
     "beshkan": {
       "handle": "beshkan",
-      "last_checked": 1796552693,
-      "last_nodes_yield": 19,
-      "total_nodes_yield": 149,
-      "checks_count": 6,
+      "last_checked": 1796830064,
+      "last_nodes_yield": 26,
+      "total_nodes_yield": 175,
+      "checks_count": 7,
       "is_active": true,
       "sub_url": "https://t.me/s/beshkan",
-      "oldest_post_id": 16929
+      "oldest_post_id": 16884
     },
     "beshkan_admin": {
       "handle": "beshkan_admin",
@@ -17714,13 +17754,13 @@
     },
     "hope_net": {
       "handle": "hope_net",
-      "last_checked": 1796552007,
-      "last_nodes_yield": 78,
-      "total_nodes_yield": 310,
-      "checks_count": 4,
+      "last_checked": 1796827107,
+      "last_nodes_yield": 79,
+      "total_nodes_yield": 389,
+      "checks_count": 5,
       "is_active": true,
       "sub_url": "https://t.me/s/hope_net",
-      "oldest_post_id": 94231
+      "oldest_post_id": 94211
     },
     "vpncustomize": {
       "handle": "vpncustomize",
@@ -17797,10 +17837,10 @@
     },
     "hesarweb": {
       "handle": "hesarweb",
-      "last_checked": 1796552176,
+      "last_checked": 1796827333,
       "last_nodes_yield": 2,
-      "total_nodes_yield": 7,
-      "checks_count": 4,
+      "total_nodes_yield": 9,
+      "checks_count": 5,
       "is_active": true,
       "sub_url": "https://t.me/s/hesarweb",
       "oldest_post_id": 1
@@ -20745,11 +20785,11 @@
     },
     "set_v2ray": {
       "handle": "set_v2ray",
-      "last_checked": 1796552623,
-      "last_nodes_yield": 7,
+      "last_checked": 1796829800,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 13,
-      "checks_count": 2,
-      "is_active": true,
+      "checks_count": 3,
+      "is_active": false,
       "sub_url": "https://t.me/s/set_v2ray",
       "oldest_post_id": 2688
     },
@@ -22167,13 +22207,13 @@
     },
     "netfreedom0": {
       "handle": "netfreedom0",
-      "last_checked": 1796551931,
-      "last_nodes_yield": 38,
-      "total_nodes_yield": 38,
-      "checks_count": 1,
+      "last_checked": 1796827091,
+      "last_nodes_yield": 41,
+      "total_nodes_yield": 79,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://t.me/s/netfreedom0",
-      "oldest_post_id": 1561
+      "oldest_post_id": 1541
     },
     "v2raymg_fast": {
       "handle": "v2raymg_fast",
@@ -22195,13 +22235,13 @@
     },
     "v2raxx": {
       "handle": "v2raxx",
-      "last_checked": 1796552299,
-      "last_nodes_yield": 9,
-      "total_nodes_yield": 9,
-      "checks_count": 1,
+      "last_checked": 1796827432,
+      "last_nodes_yield": 33,
+      "total_nodes_yield": 42,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://t.me/s/v2raxx",
-      "oldest_post_id": 6239
+      "oldest_post_id": 5495
     },
     "v2raxx_admin": {
       "handle": "v2raxx_admin",
@@ -23067,8 +23107,119 @@
       "is_active": false,
       "sub_url": "https://t.me/s/baza221",
       "oldest_post_id": 1
+    },
+    "cloudvpnchannel": {
+      "handle": "cloudvpnchannel",
+      "last_checked": 1796827931,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/cloudvpnchannel",
+      "oldest_post_id": 9154
+    },
+    "vpnwedbaz": {
+      "handle": "vpnwedbaz",
+      "last_checked": 1796827932,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/vpnwedbaz"
+    },
+    "usfree1": {
+      "handle": "usfree1",
+      "last_checked": 1796827933,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/usfree1"
+    },
+    "nufilter": {
+      "handle": "nufilter",
+      "last_checked": 1796828144,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/nufilter",
+      "oldest_post_id": 8954
+    },
+    "v2raxx_bot": {
+      "handle": "v2raxx_bot",
+      "last_checked": 1796828176,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/v2raxx_bot"
+    },
+    "cloudvpnsupport": {
+      "handle": "cloudvpnsupport",
+      "last_checked": 1796828350,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/cloudvpnsupport"
+    },
+    "cloudvpn_tgbot": {
+      "handle": "cloudvpn_tgbot",
+      "last_checked": 1796828394,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/cloudvpn_tgbot"
+    },
+    "cloudvpnvip": {
+      "handle": "cloudvpnvip",
+      "last_checked": 1796828754,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/cloudvpnvip",
+      "oldest_post_id": 1
+    },
+    "freeappnfvpnbot": {
+      "handle": "freeappnfvpnbot",
+      "last_checked": 1796828833,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/freeappnfvpnbot"
+    },
+    "nufilter_vip_bot": {
+      "handle": "nufilter_vip_bot",
+      "last_checked": 1796828979,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/nufilter_vip_bot"
+    },
+    "fastus": {
+      "handle": "fastus",
+      "last_checked": 1796831545,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/fastus"
+    },
+    "nod4": {
+      "handle": "nod4",
+      "last_checked": 1796831545,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/nod4"
     }
   },
-  "last_run_api_requests": 226,
-  "total_api_requests": 7365
+  "last_run_api_requests": 192,
+  "total_api_requests": 7557
 }

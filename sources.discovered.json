@@ -2187,6 +2187,18 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "sub-bfa00f9ce1",
+      "name": "Discovered Sub (https://panel.darvaze-mamad.ir...)",
+      "url": "https://panel.darvaze-mamad.ir:8000/sub/djMsMTEsMTc5Njc5NDE1MQ.PTuoSpHsLEsAFp_LZruJfFkKPyo2sxRiD59_ox0AOH8",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
     }
   ]
 }
