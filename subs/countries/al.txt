@@ -2,14 +2,16 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#[✅] [🇦🇱 AL] SS | src:0xradikal-all | 167ms
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU3hMWEZ0b21ZOXlwTzRvOHJyTldFcE5TWkVGenNNbmZoQkVUVWQzb093PQ==@130.49.189.158:43558#[✅] [🇦🇱 AL] SS | src:lalatinahub-mineral
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ==@130.49.189.158:43558#[✅] [🇦🇱 AL] SS | src:0xradikal-all
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ==@130.49.189.158:43558#[✅] [🇦🇱 AL] SS | src:gh-c964add1d0
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKWWV2T3JtdWp1ckpzTlAxYXRhMGtOZmpzeHdGTEFoZ0Q3M21yWlBKUDFJPQ==@130.49.189.158:43558#[✅] [🇦🇱 AL] SS | src:0xradikal-all
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQdjBwQ1lRcTMxazdFd2gySFlnSHJSalNEekJyQ01sK2hHMHBrQjJaK2hrPQ==@130.49.189.158:43558#[✅] [🇦🇱 AL] SS | src:mahdi0024-proxycollector
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ==@130.49.189.158:43558#[✅] [🇦🇱 AL] SS | src:mahdi0024-proxycollector
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?flow=xtls-rprx-vision&security=reality&sni=fi1.s812331.shop&fp=chrome&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789&encryption=none&type=tcp#[✅] [🇦🇱 AL] VLESS-Reality | src:0xradikal-all | 140ms
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQdjBwQ1lRcTMxazdFd2gySFlnSHJSalNEekJyQ01sK2hHMHBrQjJaK2hrPQ@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKWWV2T3JtdWp1ckpzTlAxYXRhMGtOZmpzeHdGTEFoZ0Q3M21yWlBKUDFJPQ@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU3hMWEZ0b21ZOXlwTzRvOHJyTldFcE5TWkVGenNNbmZoQkVUVWQzb093PQ@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
 ss://YWVzLTI1Ni1nY206dHhtSzlXaHdQNldQaFA3aHFTQkxWeHBO@31.171.153.133:34687#[🇦🇱 AL] SS | src:farid-karimi-mixed-iran
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplR0tEUXhmM1RDOWVabGV4N3VMbGg4MzRzSi8wMFp1QlFtbDNTTFQ3TStvPQ@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
 vless://69eb5502-0090-47be-a602-2c61c2074d93@wwww.qarvian.ir:443?encryption=none&security=tls&sni=firefox.com&insecure=0&allowInsecure=0&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&type=ws&host=albaniaoijji.global.ssl.fastly.net#[🇦🇱 AL] VLESS-ws | src:0xradikal-all
 vless://f62a37f3-f7df-4673-a7c8-06a9fc72c6ea@yt.alba.xanka.best:1337?security=reality&alpn=http/1.1&encryption=none&pbk=0OajRGdqF2S2JJgKYcsq6nIF3K_ypFYCTUzCjR8Wh1o&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yt.alba.xanka.best&sid=c692a719#[🇦🇱 AL] VLESS-Reality | src:0xradikal-all
 vless://iCaYLyqSFgn5Nt@157.22.240.50:443?security=reality&encryption=none&pbk=XMvZvBbY8rIlWFNGB6IDzDOf-xBPm4737KN9weKltBc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ovhcloud.com&sid=f5bce2ac#[🇦🇱 AL] VLESS-Reality | src:0xradikal-all

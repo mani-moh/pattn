@@ -2,12 +2,15 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?sni=www.bing.com&path=%2f&allow_insecure=1#[✅] [🇮🇱 IL] Hysteria2 | src:0xradikal-all
+vless://26843758-24de-4f76-b5d0-624038e353c4@79.182.70.192:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#[✅] [🇮🇱 IL] VLESS-Reality | src:0xradikal-all | 125ms
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#[🇮🇱 IL] VLESS-Reality | src:sub-1218e5f2fc
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@84.75.64.35:25497?type=tcp&security=reality&sni=api-netherlands.peregrine-sub.net&fp=firefox&pbk=M3cW3uVtrRj74OwV9utDH4GtkPOFYTplPZvON6zTlno&sid=cf26ac9caceaca85&flow=xtls-rprx-vision#[🇮🇱 IL] VLESS-Reality | src:igareck-vless-rus
 ss://YWVzLTI1Ni1jZmI6ODQ2MDQwMDEzMA@83.229.73.120:50003#[🇮🇱 IL] SS | src:farid-karimi-mixed-iran
 ss://YWVzLTI1Ni1jZmI6NDQxNTkzNDI5NQ@31.133.100.49:50004#[🇮🇱 IL] SS | src:farid-karimi-mixed-iran
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpzY0RqNjhmdjZ4a01nMm5wOVJnVw@212.199.61.55:8389#[🇮🇱 IL] SS | src:farid-karimi-mixed-iran
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@mirror-poland.peregrine-sub.net:25320?flow=xtls-rprx-vision&fp=firefox&pbk=B83DAn301ykYkwRRmvkZwB_3YAIuZxlC7LsROat4sk4&security=reality&sid=f87d50c26ab9ee8e&sni=mirror-poland.peregrine-sub.net&type=raw&encryption=none#[🇮🇱 IL] VLESS-Reality | src:igareck-vless-rus
+vless://ae727302-8491-4887-b1c5-559cf7e348bf@619d4dt.pl12.safetunn.shop:443?type=tcp&security=reality&sni=619d4dt.pl12.safetunn.shop&fp=firefox&pbk=CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8&sid=3931b14844ada3ca&spx=%2F&encryption=none#[🇮🇱 IL] VLESS-Reality | src:igareck-vless-rus
+vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#[🇮🇱 IL] VLESS-Reality | src:farid-karimi-vless-iran
+vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#[🇮🇱 IL] VLESS-Reality | src:farid-karimi-vless-iran
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozMTdmMTNjNWMyZWJkZWEz@5.188.227.18:11201#[🇮🇱 IL] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozMTdmMTNjNWMyZWJkZWEz@5.188.227.18:11202#[🇮🇱 IL] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozMTdmMTNjNWMyZWJkZWEz@5.188.227.18:11203#[🇮🇱 IL] SS | src:sub-07d2577deb
@@ -19,5 +22,3 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphYmU1OTVhZWI3YTZhMDM1@163.171.213.47:12025#[
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyZTVjNzVjMzVkN2VlOTI5@163.171.213.47:19702#[🇮🇱 IL] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkMTIxMzg1ZjcwMGE2OTE1@163.171.213.46:11201#[🇮🇱 IL] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoQ2diVW5NYW9BZlNndkU4SUtkbkd1@77.221.132.206:24759#[🇮🇱 IL] SS | src:lalatinahub-mineral
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com%2F%3Ftelegram---marambashi---marambashi---marambashi---marambashi&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#[🇮🇱 IL] VLESS-Reality | src:sub-1218e5f2fc
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#[🇮🇱 IL] VLESS-Reality | src:sub-1218e5f2fc

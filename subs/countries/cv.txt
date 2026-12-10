@@ -2,10 +2,10 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vless://80d271f3-0cae-464a-878a-fd338fb43e1b@172.67.150.10:2087?path=%2Fws-v8k3m9&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.va3lsho.cv&fp=chrome&type=ws&allowInsecure=0&sni=cdn.va3lsho.cv#[🇨🇻 CV] VLESS-ws | src:miladtahanian-mixed-iran
 vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
-vless://13001c5c-c691-4d64-a8ff-83084ff82d3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:0xradikal-all
 vless://53898a0c-ccc7-493b-b2aa-bf5201047d6e@perplexity.ai:443?path=/t.me-SubGift&security=tls&alpn=http/1.1&encryption=mlkem768x25519plus.native.0rtt.1NcyCu6ue5CKimjX6AHfULKg5BOqMRfT6UoU0-kIXVU&insecure=0&host=night.subgift.cv&fp=unsafe&type=ws&allowInsecure=0&flow=xtls-rprx-vision&sni=night.subgift.cv#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:12443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:8443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
+vless://80d271f3-0cae-464a-878a-fd338fb43e1b@172.67.150.10:2087?path=/ws-v8k3m9&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=cdn.va3lsho.cv&fp=chrome&type=ws&allowInsecure=0&sni=cdn.va3lsho.cv#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
 vless://e901dc50-5de5-4e7f-920d-9069a14dbd3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:0xradikal-all
+vless://13001c5c-c691-4d64-a8ff-83084ff82d3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:sub-a0f0217246
