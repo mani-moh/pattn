@@ -2199,6 +2199,67 @@
         "subscription"
       ],
       "enabled": true
+    },
+    {
+      "id": "sub-d58b2f6d9b",
+      "name": "Web Mined (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/cannykorea102030-wq/best-v2ray-sub/main/sub/top10_base64.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "web-mined"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-1a43d23db3",
+      "name": "Web Mined (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/cannykorea102030-wq/best-v2ray-sub/main/sub/top10.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "web-mined"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-c8c5d4abb9",
+      "name": "Web Mined (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/cannykorea102030-wq/best-v2ray-sub/main/sub/clean_all.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "web-mined"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-016e305729",
+      "name": "Web Mined (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/cannykorea102030-wq/best-v2ray-sub/main/sub/clean_all_base64.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "web-mined"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-proxyvpn11",
+      "name": "Telegram @proxyvpn11",
+      "url": "https://t.me/s/proxyvpn11",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
