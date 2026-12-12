@@ -2,7 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vless://d576ed5e-a072-4ac7-955e-9afb9aef0b8f@172.67.150.10:2087?alpn=http%2F1.1&encryption=none&fp=chrome&host=cdn.va3lsho.cv&path=%2Fws-v8k3m9&security=tls&sni=cdn.va3lsho.cv&type=ws#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
+vless://d576ed5e-a072-4ac7-955e-9afb9aef0b8f@172.67.150.10:2087?alpn=http%2F1.1&encryption=none&fp=chrome&host=cdn.va3lsho.cv&path=%2Fws-v8k3m9&security=tls&sni=cdn.va3lsho.cv&type=ws#[🇨🇻 CV] VLESS-ws | src:matinghanbari-all
 vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://53898a0c-ccc7-493b-b2aa-bf5201047d6e@perplexity.ai:443?path=/t.me-SubGift&security=tls&alpn=http/1.1&encryption=mlkem768x25519plus.native.0rtt.1NcyCu6ue5CKimjX6AHfULKg5BOqMRfT6UoU0-kIXVU&insecure=0&host=night.subgift.cv&fp=unsafe&type=ws&allowInsecure=0&flow=xtls-rprx-vision&sni=night.subgift.cv#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:12443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
