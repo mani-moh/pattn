@@ -3,8 +3,8 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by PattN Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
 
-**Last Sync:** `2026-12-11 19:15:38 UTC`  
-**Total Channels Scanned:** `1747` | **Pending Queue:** `2` | **Active Discovered Feeds:** `91` | **Current Node Yield:** `11091`
+**Last Sync:** `2026-12-12 18:09:24 UTC`  
+**Total Channels Scanned:** `1763` | **Pending Queue:** `7` | **Active Discovered Feeds:** `90` | **Current Node Yield:** `11034`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
@@ -25,8 +25,8 @@
 | 13 | `@v2cnf` | **173** | 9 | [Open Feed](https://t.me/s/v2cnf) | 🟢 Active |
 | 14 | `@soskeynet` | **170** | 5 | [Open Feed](https://t.me/s/soskeynet) | 🟢 Active |
 | 15 | `@soskeynets` | **169** | 6 | [Open Feed](https://t.me/s/soskeynets) | 🟢 Active |
-| 16 | `@proxy_online_net` | **167** | 1 | [Open Feed](https://t.me/s/proxy_online_net) | 🟢 Active |
-| 17 | `@hddify` | **122** | 3 | [Open Feed](https://t.me/s/hddify) | 🟢 Active |
+| 16 | `@hddify` | **122** | 3 | [Open Feed](https://t.me/s/hddify) | 🟢 Active |
+| 17 | `@proxy_online_net` | **119** | 2 | [Open Feed](https://t.me/s/proxy_online_net) | 🟢 Active |
 | 18 | `@v2ray_confiig` | **116** | 7 | [Open Feed](https://t.me/s/v2ray_confiig) | 🟢 Active |
 | 19 | `@oneclickvpnkeys` | **112** | 7 | [Open Feed](https://t.me/s/oneclickvpnkeys) | 🟢 Active |
 | 20 | `@farazv2ray` | **110** | 9 | [Open Feed](https://t.me/s/farazv2ray) | 🟢 Active |
@@ -43,9 +43,9 @@
 
 ## 🧭 Discovery Queue & Exploration Horizon
 
-- Channels waiting for deep-inspection in next cycle: **2**
+- Channels waiting for deep-inspection in next cycle: **7**
 - Unique query patterns synthesized: **239**
-- NVIDIA Nemotron API calls (last run / cumulative): **356** / **8148**
+- NVIDIA Nemotron API calls (last run / cumulative): **200** / **8348**
 
 ---
 *Automated intelligence powered by PattN Pipeline*
