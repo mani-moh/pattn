@@ -2284,6 +2284,45 @@
         "subscription"
       ],
       "enabled": true
+    },
+    {
+      "id": "tg-canfingv2rayng",
+      "name": "Telegram @canfingv2rayng",
+      "url": "https://t.me/s/canfingv2rayng",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-hatunnel_vpn",
+      "name": "Telegram @hatunnel_vpn",
+      "url": "https://t.me/s/hatunnel_vpn",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-servernett",
+      "name": "Telegram @servernett",
+      "url": "https://t.me/s/servernett",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
