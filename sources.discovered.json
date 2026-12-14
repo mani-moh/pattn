@@ -2323,6 +2323,57 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "sub-65262a48da",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-v2ray_configs_pool",
+      "name": "Telegram @v2ray_configs_pool",
+      "url": "https://t.me/s/v2ray_configs_pool",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-maznet",
+      "name": "Telegram @maznet",
+      "url": "https://t.me/s/maznet",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-yamyamconfig",
+      "name": "Telegram @yamyamconfig",
+      "url": "https://t.me/s/yamyamconfig",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
