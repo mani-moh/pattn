@@ -4,10 +4,13 @@
 
 vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://2ff9ef4a-8b42-40e2-b7c3-2d7711665bcc@104.19.222.91:2096?path=/assets/v2/sync&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=c1.arvnovin.cv&fp=chrome&type=ws&allowInsecure=0&sni=c1.arvnovin.cv#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
+vless://599a659e-4053-402b-a59a-62dc9a4e669c@188.114.97.175:2096?path=/assets/v2/sync&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=c1.arvnovin.cv&fp=chrome&type=ws&allowInsecure=0&sni=c1.arvnovin.cv#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:12443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:8443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
-vless://80d271f3-0cae-464a-878a-fd338fb43e1b@172.67.150.10:2087?path=%2Fws-v8k3m9&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.va3lsho.cv&fp=chrome&type=ws&allowInsecure=0&sni=cdn.va3lsho.cv#[🇨🇻 CV] VLESS-ws | src:lalatinahub-mineral
+vless://e901dc50-5de5-4e7f-920d-9069a14dbd3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={#[🇨🇻 CV] VLESS | src:0xradikal-all
+vless://80d271f3-0cae-464a-878a-fd338fb43e1b@172.67.150.10:2087?&security=tls&fp=chrome&sni=cdn.va3lsho.cv&type=ws&headerType=none&host=cdn.va3lsho.cv&path=%2Fws-v8k3m9#[🇨🇻 CV] VLESS-ws | src:lalatinahub-mineral
 vless://66808f1f-28be-450d-bbc1-231ea740e0fa@zib.internetsab.cv:443?&security=tls&fp=chrome&sni=zib.internetsab.cv&type=grpc&serviceName=&mode=gun#[🇨🇻 CV] VLESS-grpc | src:leon406-subcrawler-vless
 vless://53898a0c-ccc7-493b-b2aa-bf5201047d6e@perplexity.ai:443?&security=tls&flow=xtls-rprx-vision&fp=unsafe&sni=night.subgift.cv&type=ws&headerType=none&host=night.subgift.cv&path=%2Ft.me-SubGift#[🇨🇻 CV] VLESS-ws | src:leon406-subcrawler-vless
 vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m3.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m3.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
 vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m1.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m1.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
+vless://b1092c37-4b88-4659-a8a1-9fe996f0f304@104.19.222.91:2096?encryption=none&security=tls&sni=c1.arvnovin.cv&fp=chrome&alpn=http/1.1&insecure=0&allowInsecure=0&type=ws&host=c1.arvnovin.cv&path=/assets/v2/sync#[🇨🇻 CV] VLESS-ws | src:tg-soskeynet

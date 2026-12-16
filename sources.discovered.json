@@ -2449,6 +2449,105 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "tg-gozarnetmelii",
+      "name": "Telegram @gozarnetmelii",
+      "url": "https://t.me/s/gozarnetmelii",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-bef3ff39be",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/MrBihal/Hddify/refs/heads/main/TICKETS",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-6c9d354210",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/MrBihal/Channel-Hddify/refs/heads/main/FILEBOX",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-04512126a2",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/MrBihal/Channel-Hddify/refs/heads/main/PAPERCLIP",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-outline_ir",
+      "name": "Telegram @outline_ir",
+      "url": "https://t.me/s/outline_ir",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-9db672bab7",
+      "name": "Discovered Sub (https://pas.roshdcollection.ir...)",
+      "url": "https://pas.roshdcollection.ir:8000/sub/roshdcollection/djMsOTE4LDE3OTQ4MTE0ODM.-cORsaktUSJdxSTDurwQFh28prweIdsfTKXuPogqJfE",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-6f8731e656",
+      "name": "Discovered Sub (https://pas.roshdcollection.ir...)",
+      "url": "https://pas.roshdcollection.ir:8000/sub/roshdcollection/djMsOTIwLDE3OTQ4NTI5MzQ.SRNtURfBxMx3zjO5yhqq7UGPRNxL_G4JvXMf6-nym6c",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-roshdcollection2",
+      "name": "Telegram @roshdcollection2",
+      "url": "https://t.me/s/roshdcollection2",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
