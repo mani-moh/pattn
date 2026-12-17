@@ -2,6 +2,8 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vmess://eyJhZGQiOiAibXZucGx1c2JvdC5zYWZlem9uZS5jdiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiTW9qaVZQTiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiODAiLCAicHMiOiAiW/Cfh6jwn4e7IENWXSBWTWVzcy10Y3AgfCBzcmM6YmFycnktZmFyLWFsbCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
+vmess://eyJhZGQiOiAib255eHZwbi5jdiIsICJpZCI6ICI2YzkxMmRhOC1kZGI1LTQwMzEtOThhOS0wMWJjMWQxYmRjZTciLCAibmV0IjogInRjcCIsICJwb3J0IjogODAsICJwcyI6ICJb8J+HqPCfh7sgQ1ZdIFZNZXNzLXRjcCB8IHNyYzpoZWxpYXRhcm9taS1jb25maWdodWItbWl4ZWQiLCAic2N5IjogImF1dG8iLCAidGxzIjogIm5vbmUiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
 vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
 vless://2ff9ef4a-8b42-40e2-b7c3-2d7711665bcc@104.19.222.91:2096?path=/assets/v2/sync&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=c1.arvnovin.cv&fp=chrome&type=ws&allowInsecure=0&sni=c1.arvnovin.cv#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
 vless://599a659e-4053-402b-a59a-62dc9a4e669c@188.114.97.175:2096?path=/assets/v2/sync&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=c1.arvnovin.cv&fp=chrome&type=ws&allowInsecure=0&sni=c1.arvnovin.cv#[🇨🇻 CV] VLESS-ws | src:0xradikal-all
@@ -14,5 +16,3 @@ vless://66808f1f-28be-450d-bbc1-231ea740e0fa@zib.internetsab.cv:443?&security=tl
 vless://53898a0c-ccc7-493b-b2aa-bf5201047d6e@perplexity.ai:443?&security=tls&flow=xtls-rprx-vision&fp=unsafe&sni=night.subgift.cv&type=ws&headerType=none&host=night.subgift.cv&path=%2Ft.me-SubGift#[🇨🇻 CV] VLESS-ws | src:leon406-subcrawler-vless
 vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m3.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m3.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
 vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m1.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m1.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
-vmess://eyJ2IjogIjIiLCAicHMiOiAiW/Cfh6jwn4e7IENWXSBWTWVzcy10Y3AgfCBzcmM6dGctbnBvcm94eSIsICJhZGQiOiAic2hpZWxkaGVhcnQuc2FmZXpvbmUuY3YiLCAicG9ydCI6ICI3MDcwIiwgImlkIjogIk1vamlWUE4iLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIm5vbmUiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-vmess://eyJ2IjogIjIiLCAicHMiOiAiW/Cfh6jwn4e7IENWXSBWTWVzcy10Y3AgfCBzcmM6dGctbnBvcm94eSIsICJhZGQiOiAibXZucGx1c2JvdC5zYWZlem9uZS5jdiIsICJwb3J0IjogIjgwIiwgImlkIjogIk1vamlWUE4iLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIm5vbmUiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
