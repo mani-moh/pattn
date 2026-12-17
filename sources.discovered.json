@@ -2548,6 +2548,70 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "sub-a911e1945c",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-v2ray_hub1200",
+      "name": "Telegram @v2ray_hub1200",
+      "url": "https://t.me/s/v2ray_hub1200",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-nporoxy",
+      "name": "Telegram @nporoxy",
+      "url": "https://t.me/s/nporoxy",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-capitan_vpn2",
+      "name": "Telegram @capitan_vpn2",
+      "url": "https://t.me/s/capitan_vpn2",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-vlessv2ray",
+      "name": "Telegram @vlessv2ray",
+      "url": "https://t.me/s/vlessv2ray",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
