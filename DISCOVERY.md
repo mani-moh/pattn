@@ -3,8 +3,8 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by PattN Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
 
-**Last Sync:** `2026-12-17 08:56:40 UTC`  
-**Total Channels Scanned:** `1995` | **Pending Queue:** `0` | **Active Discovered Feeds:** `99` | **Current Node Yield:** `11361`
+**Last Sync:** `2026-12-18 08:33:29 UTC`  
+**Total Channels Scanned:** `2069` | **Pending Queue:** `0` | **Active Discovered Feeds:** `104` | **Current Node Yield:** `11564`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
@@ -27,10 +27,10 @@
 | 15 | `@soskeynets` | **162** | 9 | [Open Feed](https://t.me/s/soskeynets) | 🟢 Active |
 | 16 | `@v2cnf` | **140** | 12 | [Open Feed](https://t.me/s/v2cnf) | 🟢 Active |
 | 17 | `@mtproxy22_v2ray` | **130** | 12 | [Open Feed](https://t.me/s/mtproxy22_v2ray) | 🟢 Active |
-| 18 | `@proxy_online_net` | **128** | 4 | [Open Feed](https://t.me/s/proxy_online_net) | 🟢 Active |
+| 18 | `@proxy_online_net` | **119** | 5 | [Open Feed](https://t.me/s/proxy_online_net) | 🟢 Active |
 | 19 | `@hddify` | **117** | 6 | [Open Feed](https://t.me/s/hddify) | 🟢 Active |
-| 20 | `@configyab_free2` | **108** | 4 | [Open Feed](https://t.me/s/configyab_free2) | 🟢 Active |
-| 21 | `@free1_vpn` | **107** | 12 | [Open Feed](https://t.me/s/free1_vpn) | 🟢 Active |
+| 20 | `@free1_vpn` | **107** | 12 | [Open Feed](https://t.me/s/free1_vpn) | 🟢 Active |
+| 21 | `@hopev2ray` | **105** | 1 | [Open Feed](https://t.me/s/hopev2ray) | 🟢 Active |
 | 22 | `web:https://raw.githubusercontent.co` | **104** | 1 | [Open Feed](https://raw.githubusercontent.com/cannykorea102030-wq/best-v2ray-sub/main/sub/clean_all.txt) | 🟢 Active |
 | 23 | `web:https://raw.githubusercontent.co` | **104** | 1 | [Open Feed](https://raw.githubusercontent.com/cannykorea102030-wq/best-v2ray-sub/main/sub/clean_all_base64.txt) | 🟢 Active |
 | 24 | `@oneclickvpnkeys` | **98** | 10 | [Open Feed](https://t.me/s/oneclickvpnkeys) | 🟢 Active |
@@ -45,7 +45,7 @@
 
 - Channels waiting for deep-inspection in next cycle: **0**
 - Unique query patterns synthesized: **273**
-- NVIDIA Nemotron API calls (last run / cumulative): **501** / **10367**
+- NVIDIA Nemotron API calls (last run / cumulative): **502** / **10869**
 
 ---
 *Automated intelligence powered by PattN Pipeline*

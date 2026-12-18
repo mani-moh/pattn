@@ -2612,6 +2612,71 @@
         "iran"
       ],
       "enabled": true
+    },
+    {
+      "id": "tg-freeiranweb",
+      "name": "Telegram @freeiranweb",
+      "url": "https://t.me/s/freeiranweb",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-astrovpn_ir",
+      "name": "Telegram @astrovpn_ir",
+      "url": "https://t.me/s/astrovpn_ir",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-astrovpn_vip",
+      "name": "Telegram @astrovpn_vip",
+      "url": "https://t.me/s/astrovpn_vip",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-araznet_channel",
+      "name": "Telegram @araznet_channel",
+      "url": "https://t.me/s/araznet_channel",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-hopev2ray",
+      "name": "Telegram @hopev2ray",
+      "url": "https://t.me/s/hopev2ray",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }
