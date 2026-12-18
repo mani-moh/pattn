@@ -2,11 +2,10 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all | 155ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all | 154ms
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all
-vless://50414e45-4c5f-5a45-5553-5a447647929f@188.114.98.0:443?encryption=none&type=ws&host=bbz1x6eau6gs.88bahpu62r.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&security=tls&alpn=http%2F1.1&fp=chrome&sni=bbz1x6eau6gs.88bahpu62r.workers.dev#[🇦🇷 AR] VLESS-ws | src:igareck-vless-rus
-vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&security=tls&encryption=none&insecure=0&host=bbz1x6eau6gs.88bahpu62r.workers.dev&type=ws&allowInsecure=0&sni=bbz1x6eau6gs.88bahpu62r.workers.dev#[🇦🇷 AR] VLESS-ws | src:farid-karimi-mixed-iran
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all
+vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?path=%2Fstream%2FPANEL_ZEUS%2F5a447647929f&security=tls&encryption=none&insecure=0&host=bbz1x6eau6gs.88bahpu62r.workers.dev&type=ws&allowInsecure=0&sni=bbz1x6eau6gs.88bahpu62r.workers.dev#[🇦🇷 AR] VLESS-ws | src:blueknight-sub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0ZjI2ZDhiYjU5M2E1ZmM1@154.205.154.200:11201#[🇦🇷 AR] SS | src:lalatinahub-mineral
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1Yjk3ODA0N2I0N2Y3ZWFi@154.205.154.184:11201#[🇦🇷 AR] SS | src:sub-07d2577deb
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw%3D%3D@190.103.176.32:989#[🇦🇷 AR] SS | src:sub-07d2577deb
