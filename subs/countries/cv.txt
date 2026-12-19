@@ -2,6 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vmess://eyJhZGQiOiAib255eHZwbi5jdiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaWQiOiAiODIwNGRhODEtMTMwZC00MjM2LTg4MWEtNWM5OWQ0NGE0MWUzIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwY3MiOiAiIiwgInBvcnQiOiAiODAiLCAicHMiOiAiW/Cfh6jwn4e7IENWXSBWTWVzcy10Y3AgfCBzcmM6aGVsaWF0YXJvbWktY29uZmlnaHViLW1peGVkIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIm5vbmUiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=
 vless://eb7bd084-cae5-4466-8045-8ea041e1fdf2@sub.mrfilter.cv:8443?encryption=none&security=tls&sni=Toys.mrfilter.cv&fp=chrome&alpn=h2%2Chttp%2F1.1%2Ch3&type=ws&host=Toys.mrfilter.cv&path=%2F#[🇨🇻 CV] VLESS-ws | src:blueknight-sub
 vless://eb7bd084-cae5-4466-8045-8ea041e1fdf2@48.102.8.126:8443?encryption=none&security=tls&sni=toys.mrfilter.cv&fp=firefox&type=ws&host=toys.mrfilter.cv&path=%2F#[🇨🇻 CV] VLESS-ws | src:blueknight-sub
 vless://01dd189b-2058-4570-b8fe-04c555057651@oral.angelmh.cv:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision#[🇨🇻 CV] VLESS-tcp | src:0xradikal-all
@@ -18,3 +19,4 @@ vless://66808f1f-28be-450d-bbc1-231ea740e0fa@zib.internetsab.cv:443?&security=tl
 vless://53898a0c-ccc7-493b-b2aa-bf5201047d6e@perplexity.ai:443?&security=tls&flow=xtls-rprx-vision&fp=unsafe&sni=night.subgift.cv&type=ws&headerType=none&host=night.subgift.cv&path=%2Ft.me-SubGift#[🇨🇻 CV] VLESS-ws | src:leon406-subcrawler-vless
 vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m1.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m1.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
 vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m3.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m3.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
+vless://d3968b12-0c2b-42f8-ac8a-d5bbf60959b3@188.114.96.152:2096?alpn=http%2F1.1&encryption=none&fp=chrome&host=c1.arvnovin.cv&path=%2Fassets%2Fv2%2Fsync&security=tls&sni=c1.arvnovin.cv&type=ws#[🇨🇻 CV] VLESS-ws | src:tg-configyab_free2

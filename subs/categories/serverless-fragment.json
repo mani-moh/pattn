@@ -2592,7 +2592,7 @@
     }
   },
   {
-    "remarks": "🇨🇦 | 134.195.196.211:18000 119ms 77.6Mbps",
+    "remarks": "🇺🇸 | 84.17.41.2:18000 244ms n/a",
     "log": {
       "loglevel": "warning"
     },
@@ -2634,7 +2634,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "134.195.196.211",
+              "address": "84.17.41.2",
               "port": 18000,
               "users": [
                 {
@@ -2695,103 +2695,7 @@
     }
   },
   {
-    "remarks": "🇺🇸 | 45.86.51.18:19999 127ms n/a",
-    "log": {
-      "loglevel": "warning"
-    },
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8"
-      ]
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "settings": {}
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "shadowsocks",
-        "settings": {
-          "servers": [
-            {
-              "address": "45.86.51.18",
-              "port": 19999,
-              "method": "aes-256-gcm",
-              "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-            }
-          ]
-        },
-        "tag": "proxy",
-        "streamSettings": {
-          "sockopt": {
-            "dialerProxy": "entry"
-          }
-        }
-      },
-      {
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "67.220.85.46",
-              "port": 18000,
-              "users": [
-                {
-                  "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "none"
-        },
-        "tag": "entry"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom",
-        "settings": {}
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole",
-        "settings": {}
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": []
-    }
-  },
-  {
-    "remarks": "🇺🇸 | 95.215.201.18:19999 208ms 197.5Mbps",
+    "remarks": "🇺🇸 | 95.215.201.18:19999 248ms 64.0Mbps",
     "log": {
       "loglevel": "warning"
     },
@@ -2858,7 +2762,7 @@
                 {
                   "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
                   "alterId": 0,
-                  "security": "aes-128-gcm"
+                  "security": "auto"
                 }
               ]
             }
@@ -2887,7 +2791,7 @@
     }
   },
   {
-    "remarks": "🇨🇦 | 23.162.200.198:18000 449ms 151.0Mbps",
+    "remarks": "🇺🇸 | 15.204.97.219:23576 925ms n/a",
     "log": {
       "loglevel": "warning"
     },
@@ -2925,17 +2829,17 @@
     ],
     "outbounds": [
       {
-        "protocol": "vmess",
+        "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "23.162.200.198",
-              "port": 18000,
+              "address": "15.204.97.219",
+              "port": 23576,
               "users": [
                 {
-                  "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-                  "alterId": 0,
-                  "security": "auto"
+                  "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -2943,7 +2847,14 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "none",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fuck.rkn",
+            "fingerprint": "chrome",
+            "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+            "shortId": "01",
+            "spiderX": ""
+          },
           "sockopt": {
             "dialerProxy": "entry"
           }
