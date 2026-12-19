@@ -15,6 +15,6 @@ vmess://eyJhZGQiOiAib255eHZwbi5jdiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIi
 vless://80d271f3-0cae-464a-878a-fd338fb43e1b@172.67.150.10:2087?path=%2Fws-v8k3m9&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.va3lsho.cv&fp=chrome&type=ws&allowInsecure=0&sni=cdn.va3lsho.cv#[🇨🇻 CV] VLESS-ws | src:lalatinahub-mineral
 vless://2ff9ef4a-8b42-40e2-b7c3-2d7711665bcc@104.19.222.91:2096?&security=tls&fp=chrome&sni=c1.arvnovin.cv&type=ws&headerType=none&host=c1.arvnovin.cv&path=%2Fassets%2Fv2%2Fsync#[🇨🇻 CV] VLESS-ws | src:leon406-subcrawler-vless
 vless://66808f1f-28be-450d-bbc1-231ea740e0fa@zib.internetsab.cv:443?&security=tls&fp=chrome&sni=zib.internetsab.cv&type=grpc&serviceName=&mode=gun#[🇨🇻 CV] VLESS-grpc | src:leon406-subcrawler-vless
-vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m3.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m3.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
 vless://53898a0c-ccc7-493b-b2aa-bf5201047d6e@perplexity.ai:443?&security=tls&flow=xtls-rprx-vision&fp=unsafe&sni=night.subgift.cv&type=ws&headerType=none&host=night.subgift.cv&path=%2Ft.me-SubGift#[🇨🇻 CV] VLESS-ws | src:leon406-subcrawler-vless
 vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m1.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m1.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless
+vless://5f58b3f5-e785-4d4f-8090-69b7780b5464@m3.taipei101.cv:443?&security=tls&fp=android&alpn=http%2F1.1&sni=m3.taipei101.cv&type=xhttp#[🇨🇻 CV] VLESS-xhttp | src:leon406-subcrawler-vless

@@ -2,9 +2,11 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all | 151ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all | 153ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.22.83.129:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.18:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all | 172ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#[✅] [🇦🇷 AR] SS | src:0xradikal-all | 174ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.22.83.129:19999#[✅] [🇦🇷 AR] SS | src:heliataromi-confighub-mixed
+vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579eefp%3Dunsafe&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws#[🇦🇷 AR] VLESS-ws | src:igareck-vless-rus
+vless://50414e45-4c5f-5a45-5553-02f655f579ee@104.24.181.93:8443?fp=ios&host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws#[🇦🇷 AR] VLESS-ws | src:blueknight-sub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0ZjI2ZDhiYjU5M2E1ZmM1@154.205.154.200:11201#[🇦🇷 AR] SS | src:lalatinahub-mineral
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1Yjk3ODA0N2I0N2Y3ZWFi@154.205.154.184:11201#[🇦🇷 AR] SS | src:sub-07d2577deb
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw%3D%3D@190.103.176.32:989#[🇦🇷 AR] SS | src:sub-07d2577deb
