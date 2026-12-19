@@ -2,10 +2,10 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.231.233.146:19999#[✅] [🇵🇹 PT] SS | src:0xradikal-all | 153ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.222.203.18:19999#[✅] [🇵🇹 PT] SS | src:0xradikal-all | 207ms
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-pt4607.shopingggg.ir:19999#[✅] [🇵🇹 PT] SS | src:0xradikal-all | 228ms
-vmess://eyJ2IjogIjIiLCAicHMiOiAiW+KchV0gW/Cfh7Xwn4e5IFBUXSBWTWVzcy10Y3AgfCBzcmM6MHhyYWRpa2FsLWFsbCB8IDQzMm1zIiwgImFkZCI6ICIxODUuMjIyLjIwMy44IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.231.233.146:19999#[✅] [🇵🇹 PT] SS | src:0xradikal-all | 168ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.222.203.18:19999#[✅] [🇵🇹 PT] SS | src:0xradikal-all | 228ms
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-pt4607.shopingggg.ir:19999#[✅] [🇵🇹 PT] SS | src:0xradikal-all | 470ms
+vmess://eyJhZGQiOiAiMTg1LjIyMi4yMDMuNiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjExMzcxIiwgInBzIjogIlvwn4e18J+HuSBQVF0gVk1lc3MtdGNwIHwgc3JjOjB4cmFkaWthbC1hbGwiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
 ss://YWVzLTI1Ni1nY206c3V1Y1NlVkxtdDZQUUtBUDc3TnRHdzl4@91.250.240.148:49339#[🇵🇹 PT] SS | src:farid-karimi-mixed-iran
 vless://508def4e-c863-4a40-b0a5-64ee001b8b3b@welovefoxy.ir:27418?security=reality&encryption=none&pbk=NK6XDLgB4fTDPA0MrAbMO1lI-abil9GMoVwonnzW5U8&headerType=none&fp=safari&spx=%2F289089858e89456&type=tcp&sni=www.sony.pt&sid=530aff9727f2#[🇵🇹 PT] VLESS-Reality | src:0xradikal-all
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.222.203.9:19999#[🇵🇹 PT] SS | src:heliataromi-confighub-mixed
