@@ -2,6 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#[✅] [🇦🇱 AL] VLESS-Reality | src:0xradikal-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQdjBwQ1lRcTMxazdFd2gySFlnSHJSalNEekJyQ01sK2hHMHBrQjJaK2hrPQ==@130.49.189.158:43558#[🇦🇱 AL] SS | src:blueknight-sub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ==@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU3hMWEZ0b21ZOXlwTzRvOHJyTldFcE5TWkVGenNNbmZoQkVUVWQzb093PQ==@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
@@ -10,7 +11,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKWWV2T3JtdWp1ckpzTlAxYXRhMGtOZmpzeHdGTEFoZ0Q
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ==@130.49.189.158:43558#[🇦🇱 AL] SS | src:farid-karimi-mixed-iran
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ==@130.49.189.158:43558#[🇦🇱 AL] SS | src:0xradikal-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplR0tEUXhmM1RDOWVabGV4N3VMbGg4MzRzSi8wMFp1QlFtbDNTTFQ3TStvPQ==@130.49.189.158:43558#[🇦🇱 AL] SS | src:blueknight-sub
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#[✅] [🇦🇱 AL] VLESS-Reality | src:0xradikal-all
 vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#[🇦🇱 AL] VLESS-Reality | src:barry-far-all
 ss://YWVzLTI1Ni1nY206dHhtSzlXaHdQNldQaFA3aHFTQkxWeHBO@31.171.153.133:34687#[🇦🇱 AL] SS | src:farid-karimi-mixed-iran
 vless://6b6611f8-dab3-4c06-957e-3a40527ae3e3@nd2.efv.me:443?encryption=none&security=tls&sni=nd2.efv.me&fp=chrome&alpn=h2&insecure=0&allowInsecure=0&type=grpc&authority=&serviceName=media.60d44c201fc77d48.SessionGateway&mode=gun#[🇦🇱 AL] VLESS-grpc | src:0xradikal-all
@@ -21,6 +21,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3VUVDbXo4T29jNUhseGhkdTNoNWJ3@103.167.234.75
 vless://8bf5c07a-acd3-4360-b940-62d6b77699af@104.16.53.11:8080?path=/&security=none&encryption=none&host=locationbasedservicesalbania-0kami.okatestoka.ir&type=httpupgrade#[🇦🇱 AL] VLESS-httpupgrade | src:elf2017spring-configshub
 vless://Parsashonam-302@91.99.16.244:443?security=reality&encryption=none&type=xhttp&path=/Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam&sni=Google.com&sid=61e683d41fdb&fp=chrome&pbk=sa5RHNjAAD3hYv4OU_YYU08gRUsmPs5JdZES5Xy3pn8&spx=/=Telegram:@V2RAYNG_IP-Telegram:@V2RAYNG_IP-Telegram:@V2RAYNG_IP-Telegram:@V2RAYNG_IP-Telegram:@V2RAYNG_IP-Telegram:@V2RAYNG_IP&mode=auto#[🇦🇱 AL] VLESS-Reality | src:elf2017spring-configshub
 vless://Parsashonam-308@91.99.16.244:443?type=xhttp&path=/Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam-Parsashonam&host=&mode=auto&security=reality&pbk=sa5RHNjAAD3hYv4OU_YYU08gRUsmPs5JdZES5Xy3pn8&fp=chrome&sni=Google.com&sid=61e683d41fdb&spx=/#[🇦🇱 AL] VLESS-Reality | src:elf2017spring-configshub
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?encryption=none&type=grpc&serviceName=grpc&security=reality&fp=firefox&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&sni=dji.com&sid=09487e55#[🇦🇱 AL] VLESS-Reality | src:lalatinahub-mineral
 vless://2ac3e8c9-b521-4b2b-8b99-49e5b8d0d9d2@5.75.198.136:34823/?type=tcp&encryption=none&flow=#[🇦🇱 AL] VLESS-tcp | src:lalatinahub-mineral
 vless://686c62d9-17a7-43c9-a40a-f6747df60a9f@104.16.250.22:2096/?type=ws&encryption=none&host=ca.adobe-connect.top&path=%2F&security=tls&sni=ca.adobe-connect.top&fp=chrome#[🇦🇱 AL] VLESS-ws | src:lalatinahub-mineral
 vless://8910cbb3-33b1-4266-a243-ac780ac63394@45.15.170.237:80/?type=ws&encryption=none&path=%2Fvless%2F#[🇦🇱 AL] VLESS-ws | src:lalatinahub-mineral
