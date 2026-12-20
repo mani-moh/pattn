@@ -2,6 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://-----------BanV2ray----------@0000000-27788888888-266-----------1---------1.kafsh-topakin.ir:2082?fp=safari&host=xmfhlpy.com&mode=auto&pbk=rE8SP-UksM1WIu_fegRQLzrtK1iZ75uu6Z7SRH6_G0o&security=reality&sni=xmfhlpy.com&type=xhttp#[✅] [🇸🇮 SI] VLESS-Reality | src:0xradikal-all
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@192.71.244.49:989#[🇸🇮 SI] SS | src:farid-karimi-mixed-iran
 vless://08c7f096-d057-4d53-82fd-c739d372887b@92.60.70.36:2053/?type=tcp&encryption=none&flow=#[🇸🇮 SI] VLESS-tcp | src:sub-07d2577deb
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw%3D%3D@91.132.94.200:989#[🇸🇮 SI] SS | src:sub-07d2577deb
