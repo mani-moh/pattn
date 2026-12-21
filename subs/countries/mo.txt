@@ -2,8 +2,8 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vmess://eyJhZGQiOiAiNDUuNjQuMjIuNTUiLCAiYWlkIjogMCwgImhvc3QiOiAiaDIuODAwODc2Lnh5eiIsICJpZCI6ICJkMjE3ZGIwYy0wZmFhLTQyNzAtZWEzOC1lNjA5M2Q5Nzc0ZTMiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogNDQzLCAicHMiOiAiW/Cfh7Lwn4e0IE1PXSBWTWVzcy13cyB8IHNyYzptYXRpbmdoYW5iYXJpLWFsbCIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@60.246.23.48:443?encryption=none&security=tls&sni=senflarelink-node-id69yf.pages.dev&fp=chrome&type=ws&host=senflarelink-node-id69yf.pages.dev&path=%2F#[🇲🇴 MO] VLESS-ws | src:heliataromi-confighub-mixed
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@60.246.9.58:443?encryption=none&security=tls&sni=senflarelink-node-86rj98.pages.dev&fp=chrome&type=ws&host=senflarelink-node-86rj98.pages.dev&path=%2F#[🇲🇴 MO] VLESS-ws | src:heliataromi-confighub-mixed
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@125.31.3.135:443?encryption=none&security=tls&sni=senflarelink-node-dijayx.pages.dev&fp=chrome&type=ws&host=senflarelink-node-dijayx.pages.dev&path=%2F#[🇲🇴 MO] VLESS-ws | src:heliataromi-confighub-mixed
-vless://49af75d4-31d0-4322-b425-630be07030e1@140.248.171.91:80?type=ws&encryption=none&flow=&host=fdsgszd.global.ssl.fastly.net&path=%2F#[🇲🇴 MO] VLESS-ws | src:lalatinahub-mineral
+vless://f1c59600-f7cc-45ac-ab6f-47d54f28ef8b@helek.cpminig.com:443?sni=www.cathaypacific.com&flow=xtls-rprx-vision&fp=chrome&security=tls#[🇲🇴 MO] VLESS | src:ermaozi-get-subscribe
+vless://014edac7-8c0f-47b1-9556-c0f5dac16d4c@helek.cpminig.com:443?sni=www.cathaypacific.com&flow=xtls-rprx-vision&fp=chrome&security=tls#[🇲🇴 MO] VLESS | src:ermaozi-get-subscribe
+vless://49af75d4-31d0-4322-b425-630be07030e1@140.248.171.91:80/?type=ws&encryption=none&flow=&host=fdsgszd.global.ssl.fastly.net&path=%2F#[🇲🇴 MO] VLESS-ws | src:lalatinahub-mineral
+vless://f1c59600-f7cc-45ac-ab6f-47d54f28ef8b@hp.cpminig.com:443?mode=multi&security=reality&encryption=none&type=tcp&flow=xtls-rprx-vision&pbk=b0TDWhxnBZIjjv73j1MWmbdzHB-93HLHvOZ1BeNRCFs&sid=fb6f1ba0&sni=www.apple.com&servername=www.apple.com&spx=%2F&fp=chrome#[🇲🇴 MO] VLESS-Reality | src:sub-1daab6b042
+vless://014edac7-8c0f-47b1-9556-c0f5dac16d4c@hp.cpminig.com:443?mode=multi&security=reality&encryption=none&type=tcp&flow=xtls-rprx-vision&pbk=b0TDWhxnBZIjjv73j1MWmbdzHB-93HLHvOZ1BeNRCFs&sid=fb6f1ba0&sni=www.apple.com&servername=www.apple.com&spx=%2F&fp=chrome#[🇲🇴 MO] VLESS-Reality | src:sub-c7bc395004

@@ -2787,6 +2787,93 @@
         "subscription"
       ],
       "enabled": true
+    },
+    {
+      "id": "sub-1daab6b042",
+      "name": "Discovered Sub (https://online.teaart.one/chay...)",
+      "url": "https://online.teaart.one/chayi/114514/subscribe/914b64cc2baf83e86b0f5e9f57595707",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-c7bc395004",
+      "name": "Discovered Sub (https://online.teaart.one/chay...)",
+      "url": "https://online.teaart.one/chayi/114514/subscribe/9cef2ee859f21f1af6321e0563e6854f",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-juzibaipiao",
+      "name": "Telegram @juzibaipiao",
+      "url": "https://t.me/s/juzibaipiao",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-b363394b47",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/zieng2/wl/refs/heads/main/vless_lite.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sub-57ca928f83",
+      "name": "Discovered Sub (https://raw.githubusercontent....)",
+      "url": "https://raw.githubusercontent.com/MrBihal/Channel-Hddify/refs/heads/main/Meli",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-networld_vpn",
+      "name": "Telegram @networld_vpn",
+      "url": "https://t.me/s/networld_vpn",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tg-poroxybaz",
+      "name": "Telegram @poroxybaz",
+      "url": "https://t.me/s/poroxybaz",
+      "verified_upstream": false,
+      "format": "telegram_web",
+      "tags": [
+        "auto-discovered",
+        "telegram",
+        "iran"
+      ],
+      "enabled": true
     }
   ]
 }

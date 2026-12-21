@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": 1797753848,
+  "last_updated": 1797843625,
   "queries_executed": [
     "site:t.me \"vless://\" reality",
     "site:t.me \"vmess://\" OR \"trojan://\" iran",
@@ -283,9 +283,7 @@
     "gh:gh:filename:subscriptions.txt OR filename:configs.json OR filename:nodes.yml OR filename:proxies.yaml OR filename:servers.json OR filename:links.txt OR filename:subscription.yml (vless OR hysteria2 OR trojan OR vmess OR reality OR tuic) (free OR public OR daily OR auto OR aggregate OR mirror OR backup) pushed:>2025-01-01 sort:updated-desc -user:cyrusalbert -user:raydikalx -user:azadnet -user:shadowsocksm",
     "gh:gh:fork:true (user:raydikalx OR user:shadowsocksm OR user:cyrusalbert OR user:azadnet OR user:v2ray-official OR user:v2cnf) (vless OR hysteria2 OR trojan OR vmess OR reality OR tuic) pushed:>2025-01-01 sort:updated-desc language:Go,Python,JavaScript,TypeScript,Rust,Shell"
   ],
-  "candidate_queue": [
-    "shotinet"
-  ],
+  "candidate_queue": [],
   "candidate_scores": {
     "configshub": 1,
     "configshub2": 2,
@@ -4771,7 +4769,76 @@
     "astrocrypto_ir": 1,
     "tapswap_mirror_2_bot": 1,
     "astrobyte": 1,
-    "shotinet": 6
+    "shotinet": 6,
+    "shotinetad": 8,
+    "hulk_net_bot": 8,
+    "etemadshotinet": 6,
+    "lesson14": 1,
+    "dc0041t": 1,
+    "cloudflare": 1,
+    "lesson7": 1,
+    "weathered": 1,
+    "juzibaipiao": 1,
+    "manzariyeh_rash": 1,
+    "funny1": 1,
+    "jokes": 1,
+    "health": 1,
+    "flashovo": 3,
+    "juzi12138bot": 3,
+    "juzi_8186": 3,
+    "juzi66": 3,
+    "sosoo": 1,
+    "bbyvpn": 6,
+    "feiniaoyunjichang": 1,
+    "bbyvpn_notice": 6,
+    "bbykf_bot": 1,
+    "kreativ": 1,
+    "wetylgtest": 1,
+    "foriran": 6,
+    "ea22e7t": 1,
+    "gostar23": 1,
+    "faka23": 1,
+    "giti": 1,
+    "priliv": 1,
+    "img2": 1,
+    "a213": 1,
+    "de4lton2": 1,
+    "aa4de5t": 1,
+    "mcde": 1,
+    "kana": 1,
+    "official": 1,
+    "trojan1": 6,
+    "noted": 1,
+    "neutral": 1,
+    "pretty": 1,
+    "kind": 1,
+    "neymar": 1,
+    "cell": 1,
+    "prep": 1,
+    "proxyip": 6,
+    "lili": 1,
+    "forelle": 1,
+    "jeod": 1,
+    "viptun": 1,
+    "mt_rizx": 1,
+    "nextipkf": 1,
+    "kazakhstan": 1,
+    "relay": 1,
+    "apanel": 1,
+    "real2": 1,
+    "chipsey": 1,
+    "rcyvbmmqlzwprnktjdfs": 1,
+    "wallacebrokerage": 1,
+    "sca16": 1,
+    "popos": 1,
+    "networld_vpn": 6,
+    "poroxybaz": 2,
+    "new_folder_revil": 1,
+    "v2rang_box": 1,
+    "networldvpn_bot": 6,
+    "vpn_v2rang_box": 6,
+    "fardad": 1,
+    "sv10": 1
   },
   "visited_channels": [
     "configshub",
@@ -6924,7 +6991,32 @@
     "1freeiranweb",
     "astrovpn",
     "astrovpn_offcial",
-    "dns16"
+    "dns16",
+    "shotinet",
+    "shotinetad",
+    "hulk_net_bot",
+    "etemadshotinet",
+    "lesson14",
+    "cloudflare",
+    "lesson7",
+    "juzibaipiao",
+    "bbyvpn",
+    "juzi12138bot",
+    "juzi_8186",
+    "juzi66",
+    "bbyvpn_notice",
+    "feiniaoyunjichang",
+    "foriran",
+    "trojan1",
+    "official",
+    "proxyip",
+    "viptun",
+    "relay",
+    "apanel",
+    "networld_vpn",
+    "poroxybaz",
+    "networldvpn_bot",
+    "vpn_v2rang_box"
   ],
   "rejected_channels": [
     "lava",
@@ -9115,7 +9207,51 @@
     "astrobuybot",
     "astrocrypto_ir",
     "tapswap_mirror_2_bot",
-    "astrobyte"
+    "astrobyte",
+    "dc0041t",
+    "weathered",
+    "manzariyeh_rash",
+    "flashovo",
+    "funny1",
+    "jokes",
+    "health",
+    "sosoo",
+    "bbykf_bot",
+    "kreativ",
+    "wetylgtest",
+    "ea22e7t",
+    "gostar23",
+    "faka23",
+    "giti",
+    "priliv",
+    "img2",
+    "a213",
+    "de4lton2",
+    "aa4de5t",
+    "mcde",
+    "kana",
+    "noted",
+    "neutral",
+    "pretty",
+    "kind",
+    "neymar",
+    "cell",
+    "prep",
+    "lili",
+    "forelle",
+    "jeod",
+    "mt_rizx",
+    "nextipkf",
+    "kazakhstan",
+    "real2",
+    "chipsey",
+    "rcyvbmmqlzwprnktjdfs",
+    "wallacebrokerage",
+    "sca16",
+    "popos",
+    "new_folder_revil",
+    "fardad",
+    "sv10"
   ],
   "visited_urls": [
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/sub.txt",
@@ -9448,7 +9584,16 @@
     "https://raw.githubusercontent.com/MrBihal/Channel-Hddify/refs/heads/main/wheel",
     "https://raw.githubusercontent.com/MrBihal/Hddify/refs/heads/main/SPOON",
     "https://raw.githubusercontent.com/MrBihal/Hddify/refs/heads/main/BLUELOOP",
-    "https://raw.githubusercontent.com/MrBihal/Hddify/refs/heads/main/RIBBON"
+    "https://raw.githubusercontent.com/MrBihal/Hddify/refs/heads/main/RIBBON",
+    "https://www.lmjg.cc/sub/B-501mo_zEIjsYA97TPbv4Ef73tYLHNapRURLrOkRGU",
+    "https://uuid.dongliyun.click/subb/e6603868c122fcecedafcda46d521145",
+    "https://uuid.dongliyun.click/subb/4ebe13e201fa6e183625322a95c00009",
+    "https://online.teaart.one/chayi/114514/subscribe/914b64cc2baf83e86b0f5e9f57595707",
+    "https://online.teaart.one/chayi/114514/subscribe/9cef2ee859f21f1af6321e0563e6854f",
+    "https://raw.githubusercontent.com/zieng2/wl/refs/heads/main/vless_lite.txt",
+    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/psiphon.txt",
+    "https://raw.githubusercontent.com/voidr3aper-anon/GFW-slayer/refs/heads/main/configs/regional/iran/emergency-add-on-for-iran.json",
+    "https://raw.githubusercontent.com/MrBihal/Channel-Hddify/refs/heads/main/Meli"
   ],
   "sources_metadata": {
     "gh-731be4b5c4": {
@@ -9757,13 +9902,13 @@
     },
     "shadowsocksm": {
       "handle": "shadowsocksm",
-      "last_checked": 1797666575,
-      "last_nodes_yield": 163,
-      "total_nodes_yield": 19060,
-      "checks_count": 15,
+      "last_checked": 1797843483,
+      "last_nodes_yield": 125,
+      "total_nodes_yield": 19185,
+      "checks_count": 16,
       "is_active": true,
       "sub_url": "https://t.me/s/shadowsocksm",
-      "oldest_post_id": 14644
+      "oldest_post_id": 14580
     },
     "vlessconfig": {
       "handle": "vlessconfig",
@@ -11377,10 +11522,10 @@
     },
     "mamad1vpn": {
       "handle": "mamad1vpn",
-      "last_checked": 1797665698,
-      "last_nodes_yield": 28,
-      "total_nodes_yield": 403,
-      "checks_count": 13,
+      "last_checked": 1797842720,
+      "last_nodes_yield": 17,
+      "total_nodes_yield": 420,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/mamad1vpn",
       "oldest_post_id": 1
@@ -11459,33 +11604,33 @@
     },
     "mtproxy22_v2ray": {
       "handle": "mtproxy22_v2ray",
-      "last_checked": 1797665897,
-      "last_nodes_yield": 112,
-      "total_nodes_yield": 983,
-      "checks_count": 13,
+      "last_checked": 1797842857,
+      "last_nodes_yield": 141,
+      "total_nodes_yield": 1124,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/mtproxy22_v2ray",
-      "oldest_post_id": 3013
+      "oldest_post_id": 2992
     },
     "free1_vpn": {
       "handle": "free1_vpn",
-      "last_checked": 1797666085,
-      "last_nodes_yield": 126,
-      "total_nodes_yield": 1384,
-      "checks_count": 13,
+      "last_checked": 1797843002,
+      "last_nodes_yield": 108,
+      "total_nodes_yield": 1492,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/free1_vpn",
-      "oldest_post_id": 20944
+      "oldest_post_id": 20888
     },
     "flyv2ray": {
       "handle": "flyv2ray",
-      "last_checked": 1797666117,
-      "last_nodes_yield": 27,
-      "total_nodes_yield": 442,
-      "checks_count": 13,
+      "last_checked": 1797843035,
+      "last_nodes_yield": 21,
+      "total_nodes_yield": 463,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/flyv2ray",
-      "oldest_post_id": 15684
+      "oldest_post_id": 15658
     },
     "warpplus": {
       "handle": "warpplus",
@@ -11507,13 +11652,13 @@
     },
     "v2cnf": {
       "handle": "v2cnf",
-      "last_checked": 1797666127,
-      "last_nodes_yield": 135,
-      "total_nodes_yield": 1987,
-      "checks_count": 13,
+      "last_checked": 1797843055,
+      "last_nodes_yield": 146,
+      "total_nodes_yield": 2133,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/v2cnf",
-      "oldest_post_id": 3558
+      "oldest_post_id": 3538
     },
     "slipnet_wiki": {
       "handle": "slipnet_wiki",
@@ -11535,23 +11680,23 @@
     },
     "farazv2ray": {
       "handle": "farazv2ray",
-      "last_checked": 1797666332,
-      "last_nodes_yield": 62,
-      "total_nodes_yield": 1132,
-      "checks_count": 13,
+      "last_checked": 1797843220,
+      "last_nodes_yield": 43,
+      "total_nodes_yield": 1175,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/farazv2ray",
-      "oldest_post_id": 3410
+      "oldest_post_id": 3381
     },
     "v2ray1_ng": {
       "handle": "v2ray1_ng",
-      "last_checked": 1797666342,
-      "last_nodes_yield": 117,
-      "total_nodes_yield": 1394,
-      "checks_count": 13,
+      "last_checked": 1797843231,
+      "last_nodes_yield": 104,
+      "total_nodes_yield": 1498,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/v2ray1_ng",
-      "oldest_post_id": 22821
+      "oldest_post_id": 22783
     },
     "server01012": {
       "handle": "server01012",
@@ -11666,10 +11811,10 @@
     },
     "v2lessir": {
       "handle": "v2lessir",
-      "last_checked": 1797666362,
+      "last_checked": 1797843253,
       "last_nodes_yield": 5,
-      "total_nodes_yield": 67,
-      "checks_count": 13,
+      "total_nodes_yield": 72,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/v2lessir",
       "oldest_post_id": 1
@@ -11695,13 +11840,13 @@
     },
     "outlinereleasedkey": {
       "handle": "outlinereleasedkey",
-      "last_checked": 1797666495,
-      "last_nodes_yield": 52,
-      "total_nodes_yield": 678,
-      "checks_count": 13,
+      "last_checked": 1797843437,
+      "last_nodes_yield": 53,
+      "total_nodes_yield": 731,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/outlinereleasedkey",
-      "oldest_post_id": 2224
+      "oldest_post_id": 2204
     },
     "whitednschainbot": {
       "handle": "whitednschainbot",
@@ -11769,13 +11914,13 @@
     },
     "homayounconfigs": {
       "handle": "homayounconfigs",
-      "last_checked": 1797666543,
-      "last_nodes_yield": 20,
-      "total_nodes_yield": 483,
-      "checks_count": 13,
+      "last_checked": 1797843449,
+      "last_nodes_yield": 38,
+      "total_nodes_yield": 521,
+      "checks_count": 14,
       "is_active": true,
       "sub_url": "https://t.me/s/homayounconfigs",
-      "oldest_post_id": 9184
+      "oldest_post_id": 9144
     },
     "panel": {
       "handle": "panel",
@@ -12099,23 +12244,23 @@
     },
     "privatevpns": {
       "handle": "privatevpns",
-      "last_checked": 1797665942,
-      "last_nodes_yield": 39,
-      "total_nodes_yield": 289,
-      "checks_count": 12,
+      "last_checked": 1797842868,
+      "last_nodes_yield": 20,
+      "total_nodes_yield": 309,
+      "checks_count": 13,
       "is_active": true,
       "sub_url": "https://t.me/s/privatevpns",
-      "oldest_post_id": 26077
+      "oldest_post_id": 26041
     },
     "bored_vpn": {
       "handle": "bored_vpn",
-      "last_checked": 1797665952,
-      "last_nodes_yield": 84,
-      "total_nodes_yield": 496,
-      "checks_count": 12,
+      "last_checked": 1797842879,
+      "last_nodes_yield": 50,
+      "total_nodes_yield": 546,
+      "checks_count": 13,
       "is_active": true,
       "sub_url": "https://t.me/s/bored_vpn",
-      "oldest_post_id": 8416
+      "oldest_post_id": 8396
     },
     "paskoocheh": {
       "handle": "paskoocheh",
@@ -12289,23 +12434,23 @@
     },
     "givevpn": {
       "handle": "givevpn",
-      "last_checked": 1797665983,
-      "last_nodes_yield": 54,
-      "total_nodes_yield": 681,
-      "checks_count": 12,
+      "last_checked": 1797842909,
+      "last_nodes_yield": 43,
+      "total_nodes_yield": 724,
+      "checks_count": 13,
       "is_active": true,
       "sub_url": "https://t.me/s/givevpn",
-      "oldest_post_id": 25236
+      "oldest_post_id": 25206
     },
     "vpn_click": {
       "handle": "vpn_click",
-      "last_checked": 1797666013,
-      "last_nodes_yield": 54,
-      "total_nodes_yield": 680,
-      "checks_count": 12,
+      "last_checked": 1797842930,
+      "last_nodes_yield": 43,
+      "total_nodes_yield": 723,
+      "checks_count": 13,
       "is_active": true,
       "sub_url": "https://t.me/s/vpn_click",
-      "oldest_post_id": 18017
+      "oldest_post_id": 17987
     },
     "miaan_helpline_bot": {
       "handle": "miaan_helpline_bot",
@@ -12739,13 +12884,13 @@
     },
     "gozargahazad": {
       "handle": "gozargahazad",
-      "last_checked": 1797666373,
-      "last_nodes_yield": 24,
-      "total_nodes_yield": 312,
-      "checks_count": 12,
+      "last_checked": 1797843265,
+      "last_nodes_yield": 33,
+      "total_nodes_yield": 345,
+      "checks_count": 13,
       "is_active": true,
       "sub_url": "https://t.me/s/gozargahazad",
-      "oldest_post_id": 2063905
+      "oldest_post_id": 2063845
     },
     "masterdnsmanager": {
       "handle": "masterdnsmanager",
@@ -12795,10 +12940,10 @@
     },
     "raydikalx": {
       "handle": "raydikalx",
-      "last_checked": 1797666475,
+      "last_checked": 1797843416,
       "last_nodes_yield": 20,
-      "total_nodes_yield": 23452,
-      "checks_count": 12,
+      "total_nodes_yield": 23472,
+      "checks_count": 13,
       "is_active": true,
       "sub_url": "https://t.me/s/raydikalx",
       "oldest_post_id": 1
@@ -13074,13 +13219,13 @@
     },
     "filtershekan_channel": {
       "handle": "filtershekan_channel",
-      "last_checked": 1797666485,
-      "last_nodes_yield": 39,
-      "total_nodes_yield": 402,
-      "checks_count": 12,
+      "last_checked": 1797843427,
+      "last_nodes_yield": 46,
+      "total_nodes_yield": 448,
+      "checks_count": 13,
       "is_active": true,
       "sub_url": "https://t.me/s/filtershekan_channel",
-      "oldest_post_id": 2822
+      "oldest_post_id": 2795
     },
     "durevvpnsupportbot": {
       "handle": "durevvpnsupportbot",
@@ -13974,13 +14119,13 @@
     },
     "frog_v2ray": {
       "handle": "frog_v2ray",
-      "last_checked": 1797582420,
+      "last_checked": 1797842526,
       "last_nodes_yield": 20,
-      "total_nodes_yield": 406,
-      "checks_count": 11,
+      "total_nodes_yield": 426,
+      "checks_count": 12,
       "is_active": true,
       "sub_url": "https://t.me/s/frog_v2ray",
-      "oldest_post_id": 47428
+      "oldest_post_id": 47368
     },
     "update_releases": {
       "handle": "update_releases",
@@ -14068,13 +14213,13 @@
     },
     "beshkan": {
       "handle": "beshkan",
-      "last_checked": 1797665676,
-      "last_nodes_yield": 30,
-      "total_nodes_yield": 271,
-      "checks_count": 11,
+      "last_checked": 1797842698,
+      "last_nodes_yield": 20,
+      "total_nodes_yield": 291,
+      "checks_count": 12,
       "is_active": true,
       "sub_url": "https://t.me/s/beshkan",
-      "oldest_post_id": 16733
+      "oldest_post_id": 16693
     },
     "beshkan_admin": {
       "handle": "beshkan_admin",
@@ -14114,23 +14259,23 @@
     },
     "meliproxyy": {
       "handle": "meliproxyy",
-      "last_checked": 1797666147,
-      "last_nodes_yield": 165,
-      "total_nodes_yield": 1892,
-      "checks_count": 11,
+      "last_checked": 1797843066,
+      "last_nodes_yield": 202,
+      "total_nodes_yield": 2094,
+      "checks_count": 12,
       "is_active": true,
       "sub_url": "https://t.me/s/meliproxyy",
-      "oldest_post_id": 38054
+      "oldest_post_id": 38034
     },
     "v2ray_official": {
       "handle": "v2ray_official",
-      "last_checked": 1797666312,
-      "last_nodes_yield": 120,
-      "total_nodes_yield": 2109,
-      "checks_count": 11,
+      "last_checked": 1797843165,
+      "last_nodes_yield": 83,
+      "total_nodes_yield": 2192,
+      "checks_count": 12,
       "is_active": true,
       "sub_url": "https://t.me/s/v2ray_official",
-      "oldest_post_id": 9815
+      "oldest_post_id": 9793
     },
     "godadminv2": {
       "handle": "godadminv2",
@@ -19884,13 +20029,13 @@
     },
     "hope_net": {
       "handle": "hope_net",
-      "last_checked": 1797582341,
-      "last_nodes_yield": 80,
-      "total_nodes_yield": 697,
-      "checks_count": 9,
+      "last_checked": 1797842236,
+      "last_nodes_yield": 79,
+      "total_nodes_yield": 776,
+      "checks_count": 10,
       "is_active": true,
       "sub_url": "https://t.me/s/hope_net",
-      "oldest_post_id": 94131
+      "oldest_post_id": 94111
     },
     "vpncustomize": {
       "handle": "vpncustomize",
@@ -19967,10 +20112,10 @@
     },
     "hesarweb": {
       "handle": "hesarweb",
-      "last_checked": 1797582414,
+      "last_checked": 1797842513,
       "last_nodes_yield": 1,
-      "total_nodes_yield": 15,
-      "checks_count": 9,
+      "total_nodes_yield": 16,
+      "checks_count": 10,
       "is_active": true,
       "sub_url": "https://t.me/s/hesarweb",
       "oldest_post_id": 1
@@ -20852,13 +20997,13 @@
     },
     "shh_proxy": {
       "handle": "shh_proxy",
-      "last_checked": 1797666170,
-      "last_nodes_yield": 10,
-      "total_nodes_yield": 459,
-      "checks_count": 8,
+      "last_checked": 1797843080,
+      "last_nodes_yield": 22,
+      "total_nodes_yield": 481,
+      "checks_count": 9,
       "is_active": true,
       "sub_url": "https://t.me/s/shh_proxy",
-      "oldest_post_id": 10663
+      "oldest_post_id": 10601
     },
     "hkip": {
       "handle": "hkip",
@@ -24337,13 +24482,13 @@
     },
     "netfreedom0": {
       "handle": "netfreedom0",
-      "last_checked": 1797581798,
-      "last_nodes_yield": 53,
-      "total_nodes_yield": 229,
-      "checks_count": 6,
+      "last_checked": 1797842225,
+      "last_nodes_yield": 46,
+      "total_nodes_yield": 275,
+      "checks_count": 7,
       "is_active": true,
       "sub_url": "https://t.me/s/netfreedom0",
-      "oldest_post_id": 1459
+      "oldest_post_id": 1439
     },
     "v2raymg_fast": {
       "handle": "v2raymg_fast",
@@ -24365,13 +24510,13 @@
     },
     "v2raxx": {
       "handle": "v2raxx",
-      "last_checked": 1797665644,
-      "last_nodes_yield": 33,
-      "total_nodes_yield": 159,
-      "checks_count": 6,
+      "last_checked": 1797842663,
+      "last_nodes_yield": 28,
+      "total_nodes_yield": 187,
+      "checks_count": 7,
       "is_active": true,
       "sub_url": "https://t.me/s/v2raxx",
-      "oldest_post_id": 3752
+      "oldest_post_id": 3539
     },
     "v2raxx_admin": {
       "handle": "v2raxx_admin",
@@ -25163,13 +25308,13 @@
     },
     "proxy_online_net": {
       "handle": "proxy_online_net",
-      "last_checked": 1797581779,
-      "last_nodes_yield": 119,
-      "total_nodes_yield": 671,
-      "checks_count": 5,
+      "last_checked": 1797842195,
+      "last_nodes_yield": 123,
+      "total_nodes_yield": 794,
+      "checks_count": 6,
       "is_active": true,
       "sub_url": "https://t.me/s/proxy_online_net",
-      "oldest_post_id": 5288
+      "oldest_post_id": 5266
     },
     "proxyahb": {
       "handle": "proxyahb",
@@ -25192,13 +25337,13 @@
     },
     "configyab_free2": {
       "handle": "configyab_free2",
-      "last_checked": 1797581792,
-      "last_nodes_yield": 85,
-      "total_nodes_yield": 408,
-      "checks_count": 5,
+      "last_checked": 1797842215,
+      "last_nodes_yield": 59,
+      "total_nodes_yield": 467,
+      "checks_count": 6,
       "is_active": true,
       "sub_url": "https://t.me/s/configyab_free2",
-      "oldest_post_id": 5970
+      "oldest_post_id": 5950
     },
     "proxyonlineconfigbot": {
       "handle": "proxyonlineconfigbot",
@@ -26059,13 +26204,13 @@
     },
     "canfingv2rayng": {
       "handle": "canfingv2rayng",
-      "last_checked": 1797582473,
-      "last_nodes_yield": 85,
-      "total_nodes_yield": 201,
-      "checks_count": 4,
+      "last_checked": 1797842592,
+      "last_nodes_yield": 37,
+      "total_nodes_yield": 238,
+      "checks_count": 5,
       "is_active": true,
       "sub_url": "https://t.me/s/canfingv2rayng",
-      "oldest_post_id": 601
+      "oldest_post_id": 581
     },
     "mxv2ray": {
       "handle": "mxv2ray",
@@ -26079,10 +26224,10 @@
     },
     "hatunnel_vpn": {
       "handle": "hatunnel_vpn",
-      "last_checked": 1797665634,
+      "last_checked": 1797842653,
       "last_nodes_yield": 24,
-      "total_nodes_yield": 81,
-      "checks_count": 4,
+      "total_nodes_yield": 105,
+      "checks_count": 5,
       "is_active": true,
       "sub_url": "https://t.me/s/hatunnel_vpn",
       "oldest_post_id": 1
@@ -26714,13 +26859,13 @@
     },
     "vpsave": {
       "handle": "vpsave",
-      "last_checked": 1797665623,
-      "last_nodes_yield": 235,
-      "total_nodes_yield": 702,
-      "checks_count": 3,
+      "last_checked": 1797842641,
+      "last_nodes_yield": 237,
+      "total_nodes_yield": 939,
+      "checks_count": 4,
       "is_active": true,
       "sub_url": "https://t.me/s/vpsave",
-      "oldest_post_id": 2936
+      "oldest_post_id": 2916
     },
     "freesocks": {
       "handle": "freesocks",
@@ -27282,13 +27427,13 @@
     },
     "outline_ir": {
       "handle": "outline_ir",
-      "last_checked": 1797581787,
-      "last_nodes_yield": 25,
-      "total_nodes_yield": 54,
-      "checks_count": 2,
+      "last_checked": 1797842205,
+      "last_nodes_yield": 22,
+      "total_nodes_yield": 76,
+      "checks_count": 3,
       "is_active": true,
       "sub_url": "https://t.me/s/outline_ir",
-      "oldest_post_id": 13124
+      "oldest_post_id": 13104
     },
     "dnldmebot": {
       "handle": "dnldmebot",
@@ -27338,13 +27483,13 @@
     },
     "roshdcollection2": {
       "handle": "roshdcollection2",
-      "last_checked": 1797582443,
-      "last_nodes_yield": 31,
-      "total_nodes_yield": 35,
-      "checks_count": 2,
+      "last_checked": 1797842561,
+      "last_nodes_yield": 2,
+      "total_nodes_yield": 37,
+      "checks_count": 3,
       "is_active": true,
       "sub_url": "https://t.me/s/roshdcollection2",
-      "oldest_post_id": 5154
+      "oldest_post_id": 5087
     },
     "roshdcollection": {
       "handle": "roshdcollection",
@@ -28694,13 +28839,13 @@
     },
     "hopev2ray": {
       "handle": "hopev2ray",
-      "last_checked": 1797582497,
-      "last_nodes_yield": 105,
-      "total_nodes_yield": 105,
-      "checks_count": 1,
+      "last_checked": 1797842602,
+      "last_nodes_yield": 45,
+      "total_nodes_yield": 150,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://t.me/s/hopev2ray",
-      "oldest_post_id": 3103
+      "oldest_post_id": 3078
     },
     "dereality2": {
       "handle": "dereality2",
@@ -29598,8 +29743,239 @@
       "checks_count": 1,
       "is_active": false,
       "sub_url": "https://t.me/s/dns16"
+    },
+    "shotinet": {
+      "handle": "shotinet",
+      "last_checked": 1797841989,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/shotinet",
+      "oldest_post_id": 1718
+    },
+    "shotinetad": {
+      "handle": "shotinetad",
+      "last_checked": 1797841990,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/shotinetad"
+    },
+    "hulk_net_bot": {
+      "handle": "hulk_net_bot",
+      "last_checked": 1797842001,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/hulk_net_bot"
+    },
+    "etemadshotinet": {
+      "handle": "etemadshotinet",
+      "last_checked": 1797842014,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/etemadshotinet",
+      "oldest_post_id": 218
+    },
+    "lesson14": {
+      "handle": "lesson14",
+      "last_checked": 1797842270,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/lesson14"
+    },
+    "cloudflare": {
+      "handle": "cloudflare",
+      "last_checked": 1797842281,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/cloudflare"
+    },
+    "lesson7": {
+      "handle": "lesson7",
+      "last_checked": 1797842282,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/lesson7"
+    },
+    "juzibaipiao": {
+      "handle": "juzibaipiao",
+      "last_checked": 1797842318,
+      "last_nodes_yield": 46,
+      "total_nodes_yield": 46,
+      "checks_count": 1,
+      "is_active": true,
+      "sub_url": "https://t.me/s/juzibaipiao",
+      "oldest_post_id": 21331
+    },
+    "bbyvpn": {
+      "handle": "bbyvpn",
+      "last_checked": 1797842346,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/bbyvpn"
+    },
+    "juzi12138bot": {
+      "handle": "juzi12138bot",
+      "last_checked": 1797842357,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/juzi12138bot"
+    },
+    "juzi_8186": {
+      "handle": "juzi_8186",
+      "last_checked": 1797842404,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/juzi_8186"
+    },
+    "juzi66": {
+      "handle": "juzi66",
+      "last_checked": 1797842415,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/juzi66"
+    },
+    "bbyvpn_notice": {
+      "handle": "bbyvpn_notice",
+      "last_checked": 1797842439,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/bbyvpn_notice",
+      "oldest_post_id": 32
+    },
+    "feiniaoyunjichang": {
+      "handle": "feiniaoyunjichang",
+      "last_checked": 1797842449,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/feiniaoyunjichang"
+    },
+    "foriran": {
+      "handle": "foriran",
+      "last_checked": 1797842732,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/foriran"
+    },
+    "trojan1": {
+      "handle": "trojan1",
+      "last_checked": 1797842953,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/trojan1"
+    },
+    "official": {
+      "handle": "official",
+      "last_checked": 1797842954,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/official"
+    },
+    "proxyip": {
+      "handle": "proxyip",
+      "last_checked": 1797843099,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/proxyip"
+    },
+    "viptun": {
+      "handle": "viptun",
+      "last_checked": 1797843100,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/viptun"
+    },
+    "relay": {
+      "handle": "relay",
+      "last_checked": 1797843347,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/relay"
+    },
+    "apanel": {
+      "handle": "apanel",
+      "last_checked": 1797843348,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/apanel"
+    },
+    "networld_vpn": {
+      "handle": "networld_vpn",
+      "last_checked": 1797843539,
+      "last_nodes_yield": 42,
+      "total_nodes_yield": 42,
+      "checks_count": 1,
+      "is_active": true,
+      "sub_url": "https://t.me/s/networld_vpn",
+      "oldest_post_id": 12124
+    },
+    "poroxybaz": {
+      "handle": "poroxybaz",
+      "last_checked": 1797843550,
+      "last_nodes_yield": 78,
+      "total_nodes_yield": 78,
+      "checks_count": 1,
+      "is_active": true,
+      "sub_url": "https://t.me/s/poroxybaz",
+      "oldest_post_id": 954656
+    },
+    "networldvpn_bot": {
+      "handle": "networldvpn_bot",
+      "last_checked": 1797843577,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/networldvpn_bot"
+    },
+    "vpn_v2rang_box": {
+      "handle": "vpn_v2rang_box",
+      "last_checked": 1797843588,
+      "last_nodes_yield": 0,
+      "total_nodes_yield": 0,
+      "checks_count": 1,
+      "is_active": false,
+      "sub_url": "https://t.me/s/vpn_v2rang_box"
     }
   },
-  "last_run_api_requests": 503,
-  "total_api_requests": 11872
+  "last_run_api_requests": 501,
+  "total_api_requests": 12373
 }
