@@ -2,6 +2,7 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@62.72.166.255:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-0&host=j8zyajexutxs.gdzliieyu01s.workers.dev&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&fp=unsafe#[🇯🇴 JO] VLESS-ws | src:heliataromi-confighub-mixed
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowYmI0NDdjZWU3MjI4ZWIw@91.106.109.17:41022#[🇯🇴 JO] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYTE3YzFmNzRjZGM1MWQ1@91.106.109.17:48210#[🇯🇴 JO] SS | src:sub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxYTE3YzFmNzRjZGM1MWQ1@91.106.109.17:48211#[🇯🇴 JO] SS | src:lalatinahub-mineral
