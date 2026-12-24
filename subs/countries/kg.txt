@@ -2,8 +2,8 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vmess://eyJhZGQiOiAiMTg1LjQ4LjEzNi4xNTAiLCAiYWlkIjogMCwgImhvc3QiOiAic2F6Z2FyMjIuemFwdG8ub3JnIiwgImlkIjogIjE0YmI5MjdmLWE0ZWMtNGRlNy05MGZiLTM4OGMxZjY5ZGJjMSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvIiwgInBvcnQiOiA0NDMsICJwcyI6ICJb8J+HsPCfh6wgS0ddIFZNZXNzLXdzIHwgc3JjOm1haGFua2Vud2F5LWZyZWVkb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@104.18.32.47:443?path=%2Ffree%2F1.226.227.169%3A50001&security=tls&encryption=none&insecure=0&host=nuclear.us.kg&fp=chrome&type=ws&allowInsecure=0&sni=nuclear.us.kg#[🇰🇬 KG] VLESS-ws | src:0xradikal-all
+vmess://eyJhZGQiOiAiMTg1LjQ4LjEzNi4xNTAiLCAiYWlkIjogMCwgImhvc3QiOiAic2F6Z2FyMjIuemFwdG8ub3JnIiwgImlkIjogIjE0YmI5MjdmLWE0ZWMtNGRlNy05MGZiLTM4OGMxZjY5ZGJjMSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvIiwgInBvcnQiOiA0NDMsICJwcyI6ICJb8J+HsPCfh6wgS0ddIFZNZXNzLXdzIHwgc3JjOm1haGFua2Vud2F5LWZyZWVkb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@172.67.160.192:443?encryption=none&type=ws&security=tls&sni=nuclear.us.kg&fp=chrome&host=nuclear.us.kg&path=%2Ffree%2F103.101.153.32%3A443#[🇰🇬 KG] VLESS-ws | src:0xradikal-all
 vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@104.21.14.232:443?encryption=none&type=ws&security=tls&sni=nuclear.us.kg&fp=chrome&host=nuclear.us.kg&path=%2Ffree%2F1.226.227.169%3A50001#[🇰🇬 KG] VLESS-ws | src:farid-karimi-vless-iran
 trojan://auto@129.146.254.39:443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#[🇰🇬 KG] Trojan-ws | src:0xradikal-all
@@ -107,4 +107,4 @@ vless://a13df940-020c-465f-bc89-ee5279b5cd6a@198.62.62.75:443?encryption=none&se
 vless://a13df940-020c-465f-bc89-ee5279b5cd6a@69.84.182.70:443?encryption=none&security=tls&sni=lp.ylks.us.kg&type=ws&host=lp.ylks.us.kg&path=%2F%3Fed%3D2560#[🇰🇬 KG] VLESS-ws | src:leon406-subcrawler-vless
 vless://a13df940-020c-465f-bc89-ee5279b5cd6a@198.62.62.205:443?encryption=none&security=tls&sni=lp.ylks.us.kg&type=ws&host=lp.ylks.us.kg&path=%2F%3Fed%3D2560#[🇰🇬 KG] VLESS-ws | src:leon406-subcrawler-vless
 vless://71ed6628-5870-4d19-8a52-f2a3ba3d4898@69.84.182.1:443?&security=tls&sni=vbbc.ylks2024.us.kg&type=ws&headerType=none&host=vbbc.ylks2024.us.kg&path=%2Fyoulingkaishi#[🇰🇬 KG] VLESS-ws | src:leon406-subcrawler-vless
-vless://2bcfbfba-b446-4ad5-93ad-72af9e008f61@nuclear.us.kg:443?encryption=none&security=tls&sni=nuclear.us.kg&type=ws&host=nuclear.us.kg&path=/free/1.226.227.169:50001#[🇰🇬 KG] VLESS-ws | src:sub-65262a48da
+vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@1e2008t.lt2.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=m0dXr7T_MNjMBgPJMP2U6va36AH2-1oKfsGrcCcqSiY&sid=3a0b3002ea05630c&sni=1e2008t.lt2.hopnode.icu&serviceName=b88445b32578&spx=%2F&encryption=none#[🇰🇬 KG] VLESS-Reality | src:sub-65262a48da

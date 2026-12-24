@@ -2,7 +2,6 @@
 #profile-update-interval: 6
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=4102444800
 
-vless://df0680ca-e43c-498d-ed86-8e196eedd012@195.42.233.125:8880?mode=gun&security=none&encryption=none&type=grpc#[🇨🇵 CP] VLESS-grpc | src:0xradikal-all
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.84.188:22222?encryption=none&security=none&type=tcp#[🇨🇵 CP] VLESS-tcp | src:farid-karimi-vless-iran
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.181.219.149:22222?encryption=none&security=none&type=tcp#[🇨🇵 CP] VLESS-tcp | src:farid-karimi-vless-iran
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.161.217:22222?encryption=none&security=none&type=tcp#[🇨🇵 CP] VLESS-tcp | src:farid-karimi-vless-iran
