@@ -1,8 +1,6 @@
 name: Daily Extended Discovery (500 NVIDIA API Requests)
 
 on:
-  schedule:
-    - cron: "0 2 * * *"
   workflow_dispatch:
     inputs:
       max_api_requests:
