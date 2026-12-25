@@ -1,0 +1,63 @@
+name: Mirror NavaRoute Feeds
+
+# pattn migrated to mani-moh/navaroute. This repo is kept as a public mirror so
+# existing subscription URLs keep working with current NavaRoute data.
+# It runs no discovery and no health checks of its own.
+
+on:
+  schedule:
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pattn-git-writer
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Download NavaRoute master
+        run: |
+          set -euo pipefail
+          curl -fsSL https://codeload.github.com/mani-moh/navaroute/tar.gz/refs/heads/master | tar xz
+          test -s navaroute-master/subs/all.txt
+          lines=$(wc -l < navaroute-master/subs/all.txt)
+          echo "navaroute subs/all.txt lines: $lines"
+          if [ "$lines" -lt 1000 ]; then
+            echo "Refusing to mirror a suspiciously small feed" >&2
+            exit 1
+          fi
+
+      - name: Sync subscriptions (with legacy pattn filenames)
+        run: |
+          set -euo pipefail
+          rsync -a --delete navaroute-master/subs/ subs/
+          cp subs/balanced-500.txt subs/lite500.txt
+          cp subs/balanced-500_base64.txt subs/lite500_base64.txt
+          cp subs/fastest-100.txt subs/top100.txt
+          cp subs/fastest-100_base64.txt subs/top100_base64.txt
+          cp subs/tested.txt subs/verified.txt
+          cp subs/tested_base64.txt subs/verified_base64.txt
+          rm -rf navaroute-master
+
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add subs
+          if git diff --cached --quiet; then
+            echo "No feed changes to mirror."
+            exit 0
+          fi
+          git commit -m "chore(auto): mirror NavaRoute subscriptions [skip ci]"
+          git push origin master
