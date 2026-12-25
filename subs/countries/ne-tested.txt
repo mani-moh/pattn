@@ -1,0 +1,5 @@
+#profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL05lLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
+#profile-update-interval: 2
+# snapshot-time: 2026-12-13T09:21:47.611196+00:00
+
+vless://45e66283-51ea-4184-8104-bef27b73b989@196.196.148.234:443?security=reality&type=tcp&packetEncoding=none&sni=8cc3e3t.us12.safetunn.shop&fp=firefox&flow=xtls-rprx-vision&sid=0fce982486ad9e62&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI#%5B%F0%9F%87%B3%F0%9F%87%AA%20NE%5D%20VLESS-Reality%20%7C%20src%3Aleon406-subcrawler-vless
