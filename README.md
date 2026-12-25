@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This project has moved to [NavaRoute](https://github.com/mani-moh/navaroute).**
+> pattn is now a read-only mirror: the subscription URLs in this repo keep working and are synced from NavaRoute every 6 hours, but all development, discovery, and Iran testing happen in NavaRoute. Star/watch NavaRoute for updates. Feed counts and details below are historical (pre-migration).
+
 # 🌐 PattN - Autonomous High-Speed Proxy Aggregator & Censorship Circumvention Engine
 
 [![CI Tests](https://github.com/mani-moh/pattn/actions/workflows/ci.yml/badge.svg)](https://github.com/mani-moh/pattn/actions/workflows/ci.yml) [![Update Subs](https://github.com/mani-moh/pattn/actions/workflows/update-subs.yml/badge.svg)](https://github.com/mani-moh/pattn/actions/workflows/update-subs.yml) [![Daily Discovery](https://github.com/mani-moh/pattn/actions/workflows/daily-deep-discovery.yml/badge.svg)](https://github.com/mani-moh/pattn/actions/workflows/daily-deep-discovery.yml) ![Supported Protocols](https://img.shields.io/badge/Protocols-VLESS%20%7C%20VMess%20%7C%20Trojan%20%7C%20SS%20%7C%20Hy2%20%7C%20TUIC-brightgreen.svg) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Architecture](https://img.shields.io/badge/Architecture-Docs-blue.svg)](docs/ARCHITECTURE.md) [![Upstream Status](https://img.shields.io/badge/Sources-STATUS.md-teal.svg)](STATUS.md) [![Discovery Leaderboard](https://img.shields.io/badge/AI%20Discovery-DISCOVERY.md-purple.svg)](DISCOVERY.md)
